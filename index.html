@@ -1,174 +1,515 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gen-Z Digital — software for people who grew up online</title>
-<meta name="description" content="Gen-Z Digital is a small studio in Surat, India. Our first app, Focus Cam, turns your iPhone into a dashcam and is free on the App Store.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAuMCAxNjAuMCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiPjxkZWZzPjxjbGlwUGF0aCBpZD0ibSI+PHBhdGggZD0iTTczLjYyMjg1NzE0Mjg1NzEzIDEyNS4zODRWMTEwLjAwOEwxMTcuMTQ2ODU3MTQyODU3MTMgNTUuMkwxMTYuMDMwODU3MTQyODU3MTMgNTMuNzEySDc1LjM1ODg1NzE0Mjg1NzEzVjM0Ljg2NDAwMDAwMDAwMDAwNEgxNDYuNDEwODU3MTQyODU3MTRWNTAuMjM5OTk5OTk5OTk5OTk1TDEwMi43NjI4NTcxNDI4NTcxMyAxMDUuMDQ4TDEwMy44Nzg4NTcxNDI4NTcxMyAxMDYuNTM2SDE0NS45MTQ4NTcxNDI4NTcxM1YxMjUuMzg0WiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxwYXRoIGQ9Ik02Mi40ODA1NzE0Mjg1NzE0MyAxMjcuODY0UTQ5LjcwODU3MTQyODU3MTQzIDEyNy44NjQgNDAuNTMyNTcxNDI4NTcxNDMgMTIzLjU4NjAwMDAwMDAwMDAxUTMxLjM1NjU3MTQyODU3MTQyOCAxMTkuMzA4IDI1LjUyODU3MTQyODU3MTQzIDExMi4zNjRRMTkuNzAwNTcxNDI4NTcxNDMgMTA1LjQyIDE2Ljk3MjU3MTQyODU3MTQyOCA5Ny4yMzU5OTk5OTk5OTk5OVExNC4yNDQ1NzE0Mjg1NzE0MyA4OS4wNTE5OTk5OTk5OTk5OSAxNC4yNDQ1NzE0Mjg1NzE0MyA4MS4yNDAwMDAwMDAwMDAwMVY3OC41MTJRMTQuMjQ0NTcxNDI4NTcxNDMgNzAuMDggMTcuMDk2NTcxNDI4NTcxNDMgNjEuODMzOTk5OTk5OTk5OTk2UTE5Ljk0ODU3MTQyODU3MTQzIDUzLjU4Nzk5OTk5OTk5OTk5NCAyNS43MTQ1NzE0Mjg1NzE0MzIgNDYuODkxOTk5OTk5OTk5OTk2UTMxLjQ4MDU3MTQyODU3MTQzIDQwLjE5NiA0MC4xNjA1NzE0Mjg1NzE0MyAzNi4xNjZRNDguODQwNTcxNDI4NTcxNDMgMzIuMTM1OTk5OTk5OTk5OTk2IDYwLjQ5NjU3MTQyODU3MTQzIDMyLjEzNTk5OTk5OTk5OTk5NlE3My4wMjA1NzE0Mjg1NzE0MyAzMi4xMzU5OTk5OTk5OTk5OTYgODIuNjMwNTcxNDI4NTcxNDMgMzYuNzI0UTkyLjI0MDU3MTQyODU3MTQzIDQxLjMxMiA5OC4wNjg1NzE0Mjg1NzE0MyA0OS40MzRRMTAzLjg5NjU3MTQyODU3MTQzIDU3LjU1NiAxMDQuODg4NTcxNDI4NTcxNDIgNjguMjJIODEuODI0NTcxNDI4NTcxNDNRODEuMDgwNTcxNDI4NTcxNDMgNjQuMTI4IDc4LjIyODU3MTQyODU3MTQzIDYwLjg0MlE3NS4zNzY1NzE0Mjg1NzE0MiA1Ny41NTYgNzAuODUwNTcxNDI4NTcxNDMgNTUuNjM0UTY2LjMyNDU3MTQyODU3MTQzIDUzLjcxMiA2MC40OTY1NzE0Mjg1NzE0MyA1My43MTJRNTQuOTE2NTcxNDI4NTcxNDMgNTMuNzEyIDUwLjYzODU3MTQyODU3MTQzIDU1LjYzNFE0Ni4zNjA1NzE0Mjg1NzE0MyA1Ny41NTYgNDMuNDQ2NTcxNDI4NTcxNDMgNjEuMDg5OTk5OTk5OTk5OTk2UTQwLjUzMjU3MTQyODU3MTQzIDY0LjYyNCAzOS4wNDQ1NzE0Mjg1NzE0MyA2OS40NlEzNy41NTY1NzE0Mjg1NzE0MyA3NC4yOTU5OTk5OTk5OTk5OSAzNy41NTY1NzE0Mjg1NzE0MyA4MC4wUTM3LjU1NjU3MTQyODU3MTQzIDg1LjcwNDAwMDAwMDAwMDAxIDM5LjE2ODU3MTQyODU3MTQzIDkwLjYwMlE0MC43ODA1NzE0Mjg1NzE0MzQgOTUuNSA0My44ODA1NzE0Mjg1NzE0MyA5OS4xNThRNDYuOTgwNTcxNDI4NTcxNDMgMTAyLjgxNiA1MS42OTI1NzE0Mjg1NzE0MjYgMTA0LjhRNTYuNDA0NTcxNDI4NTcxNDMgMTA2Ljc4Mzk5OTk5OTk5OTk5IDYyLjQ4MDU3MTQyODU3MTQzIDEwNi43ODM5OTk5OTk5OTk5OVE3MC4xNjg1NzE0Mjg1NzE0MyAxMDYuNzgzOTk5OTk5OTk5OTkgNzUuNzQ4NTcxNDI4NTcxNDIgMTAzLjU2UTc5LjU5MjU3MTQyODU3MTQzIDEwMS4zMjggODEuODI0NTcxNDI4NTcxNDMgOTguMTA0VjkzLjM5Mkg2MC4wMDA1NzE0Mjg1NzE0MjZWNzcuMjcxOTk5OTk5OTk5OTlIMTEwLjM0NDU3MTQyODU3MTQzVjkzLjM5MkgxMDIuOTA0NTcxNDI4NTcxNDNWMTA3LjUyNzk5OTk5OTk5OTk5UTk3LjIwMDU3MTQyODU3MTQ0IDExNy4zMjQgODYuNzIyNTcxNDI4NTcxNDMgMTIyLjU5NFE3Ni4yNDQ1NzE0Mjg1NzE0MyAxMjcuODY0IDYyLjQ4MDU3MTQyODU3MTQzIDEyNy44NjRaIiBmaWxsPSIjMEVBNUU5Ii8+PHBhdGggZD0iTTczLjYyMjg1NzE0Mjg1NzEzIDEyNS4zODRWMTEwLjAwOEwxMTcuMTQ2ODU3MTQyODU3MTMgNTUuMkwxMTYuMDMwODU3MTQyODU3MTMgNTMuNzEySDc1LjM1ODg1NzE0Mjg1NzEzVjM0Ljg2NDAwMDAwMDAwMDAwNEgxNDYuNDEwODU3MTQyODU3MTRWNTAuMjM5OTk5OTk5OTk5OTk1TDEwMi43NjI4NTcxNDI4NTcxMyAxMDUuMDQ4TDEwMy44Nzg4NTcxNDI4NTcxMyAxMDYuNTM2SDE0NS45MTQ4NTcxNDI4NTcxM1YxMjUuMzg0WiIgZmlsbD0iI0Y0M0Y1RSIvPjxwYXRoIGQ9Ik02Mi40ODA1NzE0Mjg1NzE0MyAxMjcuODY0UTQ5LjcwODU3MTQyODU3MTQzIDEyNy44NjQgNDAuNTMyNTcxNDI4NTcxNDMgMTIzLjU4NjAwMDAwMDAwMDAxUTMxLjM1NjU3MTQyODU3MTQyOCAxMTkuMzA4IDI1LjUyODU3MTQyODU3MTQzIDExMi4zNjRRMTkuNzAwNTcxNDI4NTcxNDMgMTA1LjQyIDE2Ljk3MjU3MTQyODU3MTQyOCA5Ny4yMzU5OTk5OTk5OTk5OVExNC4yNDQ1NzE0Mjg1NzE0MyA4OS4wNTE5OTk5OTk5OTk5OSAxNC4yNDQ1NzE0Mjg1NzE0MyA4MS4yNDAwMDAwMDAwMDAwMVY3OC41MTJRMTQuMjQ0NTcxNDI4NTcxNDMgNzAuMDggMTcuMDk2NTcxNDI4NTcxNDMgNjEuODMzOTk5OTk5OTk5OTk2UTE5Ljk0ODU3MTQyODU3MTQzIDUzLjU4Nzk5OTk5OTk5OTk5NCAyNS43MTQ1NzE0Mjg1NzE0MzIgNDYuODkxOTk5OTk5OTk5OTk2UTMxLjQ4MDU3MTQyODU3MTQzIDQwLjE5NiA0MC4xNjA1NzE0Mjg1NzE0MyAzNi4xNjZRNDguODQwNTcxNDI4NTcxNDMgMzIuMTM1OTk5OTk5OTk5OTk2IDYwLjQ5NjU3MTQyODU3MTQzIDMyLjEzNTk5OTk5OTk5OTk5NlE3My4wMjA1NzE0Mjg1NzE0MyAzMi4xMzU5OTk5OTk5OTk5OTYgODIuNjMwNTcxNDI4NTcxNDMgMzYuNzI0UTkyLjI0MDU3MTQyODU3MTQzIDQxLjMxMiA5OC4wNjg1NzE0Mjg1NzE0MyA0OS40MzRRMTAzLjg5NjU3MTQyODU3MTQzIDU3LjU1NiAxMDQuODg4NTcxNDI4NTcxNDIgNjguMjJIODEuODI0NTcxNDI4NTcxNDNRODEuMDgwNTcxNDI4NTcxNDMgNjQuMTI4IDc4LjIyODU3MTQyODU3MTQzIDYwLjg0MlE3NS4zNzY1NzE0Mjg1NzE0MiA1Ny41NTYgNzAuODUwNTcxNDI4NTcxNDMgNTUuNjM0UTY2LjMyNDU3MTQyODU3MTQzIDUzLjcxMiA2MC40OTY1NzE0Mjg1NzE0MyA1My43MTJRNTQuOTE2NTcxNDI4NTcxNDMgNTMuNzEyIDUwLjYzODU3MTQyODU3MTQzIDU1LjYzNFE0Ni4zNjA1NzE0Mjg1NzE0MyA1Ny41NTYgNDMuNDQ2NTcxNDI4NTcxNDMgNjEuMDg5OTk5OTk5OTk5OTk2UTQwLjUzMjU3MTQyODU3MTQzIDY0LjYyNCAzOS4wNDQ1NzE0Mjg1NzE0MyA2OS40NlEzNy41NTY1NzE0Mjg1NzE0MyA3NC4yOTU5OTk5OTk5OTk5OSAzNy41NTY1NzE0Mjg1NzE0MyA4MC4wUTM3LjU1NjU3MTQyODU3MTQzIDg1LjcwNDAwMDAwMDAwMDAxIDM5LjE2ODU3MTQyODU3MTQzIDkwLjYwMlE0MC43ODA1NzE0Mjg1NzE0MzQgOTUuNSA0My44ODA1NzE0Mjg1NzE0MyA5OS4xNThRNDYuOTgwNTcxNDI4NTcxNDMgMTAyLjgxNiA1MS42OTI1NzE0Mjg1NzE0MjYgMTA0LjhRNTYuNDA0NTcxNDI4NTcxNDMgMTA2Ljc4Mzk5OTk5OTk5OTk5IDYyLjQ4MDU3MTQyODU3MTQzIDEwNi43ODM5OTk5OTk5OTk5OVE3MC4xNjg1NzE0Mjg1NzE0MyAxMDYuNzgzOTk5OTk5OTk5OTkgNzUuNzQ4NTcxNDI4NTcxNDIgMTAzLjU2UTc5LjU5MjU3MTQyODU3MTQzIDEwMS4zMjggODEuODI0NTcxNDI4NTcxNDMgOTguMTA0VjkzLjM5Mkg2MC4wMDA1NzE0Mjg1NzE0MjZWNzcuMjcxOTk5OTk5OTk5OTlIMTEwLjM0NDU3MTQyODU3MTQzVjkzLjM5MkgxMDIuOTA0NTcxNDI4NTcxNDNWMTA3LjUyNzk5OTk5OTk5OTk5UTk3LjIwMDU3MTQyODU3MTQ0IDExNy4zMjQgODYuNzIyNTcxNDI4NTcxNDMgMTIyLjU5NFE3Ni4yNDQ1NzE0Mjg1NzE0MyAxMjcuODY0IDYyLjQ4MDU3MTQyODU3MTQzIDEyNy44NjRaIiBmaWxsPSIjRDI0RTczIiBjbGlwLXBhdGg9InVybCgjbSkiLz48L3N2Zz4=">
+<title>Focus Cam by Gen-Z Digital — your phone, now a dashcam</title>
+<meta name="description" content="Focus Cam turns the phone you already have into a dashcam: loop recording, speed and GPS burned into every clip, crash detection and an on-device plate reader. On iPhone now, Android coming soon. Made by Gen-Z Digital, Surat, India.">
+<meta name="theme-color" content="#07080a">
+<meta property="og:title" content="Focus Cam — your phone, now a dashcam">
+<meta property="og:description" content="Loop recording, speed and GPS on every clip, crash detection and an on-device plate reader. By Gen-Z Digital.">
+<meta property="og:image" content="https://genzdigitalpl.site/assets/focus-icon.png">
+<link rel="icon" type="image/svg+xml" href="/assets/gz-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
 <style>
 :root{
-  --ink:#0F172A; --ink2:#16203A; --line:#26324D; --paper:#F8FAFC; --mute:#94A3B8;
-  --pink:#F43F5E; --orange:#D24E73; --yellow:#F43F5E; --green:#0EA5E9; --blue:#0EA5E9;
-  --logobg:transparent;
-  --grad: linear-gradient(100deg,var(--blue),var(--orange) 55%,var(--pink));
-  --disp:'Sora',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  --bg:#07080a; --bg2:#0d0f13; --card:#111419; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
+  --fg:#eef0f3; --mut:#8b93a1; --dim:#5d6470;
+  --rec:#ff3b30; --amber:#ffb224; --ok:#3ddc84;
+  --display:"Sora",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --wrap:1180px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--paper);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-h1,h2,h3{font-family:var(--disp);font-weight:600;margin:0;letter-spacing:-.01em;line-height:1.08}
-.wrap{width:min(1100px,100% - 48px);margin:auto}
-::selection{background:var(--blue);color:var(--ink)}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:3px}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.eyebrow{font:600 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);display:inline-flex;align-items:center;gap:10px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--rec);box-shadow:0 0 12px var(--rec);animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{opacity:.15}}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4.2vw,52px);line-height:1.05;font-weight:600}
+.lead{color:var(--mut);font-size:clamp(16px,1.5vw,19px);max-width:620px}
+section{position:relative}
+.sec{padding:120px 0}
 
-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:20px min(5vw,40px);background:color-mix(in srgb,var(--ink) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:34px;height:auto;display:block}
-.brand b{font-family:var(--disp);font-size:17px;font-weight:600;letter-spacing:-.01em}
-.nl{display:flex;align-items:center;gap:30px}
-.nl a:not(.btn){text-decoration:none;color:var(--mute);font-size:15px;position:relative;padding-bottom:3px}
-.nl a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--paper);transition:width .3s}
-.nl a:not(.btn):hover{color:var(--paper)}.nl a:not(.btn):hover::after{width:100%}
-@media(max-width:720px){.nl a:not(.btn){display:none}}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:9px;background:var(--blue);color:var(--ink)!important;text-decoration:none;font:500 14.5px var(--body);border:0;cursor:pointer;transition:transform .25s,background .25s}
-.btn:hover{transform:translateY(-2px);background:var(--pink)}
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(7,8,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 16px var(--display)}
+.brand img{width:30px;height:30px}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--mut);font-size:14px;transition:color .2s}
+.nav ul a:hover{color:var(--fg)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;font:600 14px var(--body);text-decoration:none;border:1px solid var(--line2);transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-1px);border-color:rgba(255,255,255,.3)}
+.btn.primary{background:var(--fg);color:#0a0b0d;border-color:var(--fg)}
+@media (max-width:820px){.nav ul{display:none}}
 
-.hero{padding:min(14vh,120px) 0 min(10vh,80px);position:relative}
-.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
-@media(max-width:860px){.hgrid{grid-template-columns:1fr}}
-h1{font-size:clamp(38px,5.4vw,60px);max-width:14ch}
-.hero p.sub{color:var(--mute);max-width:40ch;font-size:19px;margin:22px 0 32px}
-.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
-.ghost{background:transparent;color:var(--paper)!important;border:1px solid var(--line)}
-.ghost:hover{background:var(--ink2);border-color:var(--mute)}
+/* HERO */
+.hero{padding:132px 0 80px;text-align:center}
+.hero h1{font-size:clamp(42px,7.4vw,96px);line-height:.98;font-weight:700;margin:22px auto 20px;max-width:12ch}
+.hero h1 em{font-style:normal;color:var(--rec)}
+.hero .lead{margin:0 auto 34px}
+.badges{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap}
+.badge{position:relative;display:block;height:52px}
+.badge img{height:52px;width:auto}
+.badge.soon{opacity:.55;filter:grayscale(1)}
+.badge .tag{position:absolute;top:-10px;right:-8px;background:var(--amber);color:#111;font:700 10px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:6px;text-transform:uppercase;filter:none}
+.soonwrap{position:relative}
+.soonwrap .tag{position:absolute;top:-10px;right:-8px;background:var(--amber);color:#111;font:700 10px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:6px;text-transform:uppercase}
 
-.fac{position:relative;max-width:360px;margin:auto}
-.logocard{background:transparent;padding:0;opacity:0;transform:translateY(16px) scale(.96);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-.fac.go .logocard{opacity:1;transform:none}
-.logocard img{width:100%;height:auto;display:block}
+/* BEFORE / AFTER FRAME */
+.ba{position:relative;margin:64px auto 0;max-width:1080px;aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 40px 120px -30px rgba(255,59,48,.18),0 30px 80px rgba(0,0,0,.6);cursor:ew-resize;user-select:none;-webkit-user-select:none;touch-action:pan-y;--pos:38%}
+.scene{position:absolute;inset:0;background:linear-gradient(#05070c 0%,#0b1220 38%,#1a1626 52%,#0a0a0d 53%)}
+.sky-glow{position:absolute;left:0;right:0;top:30%;height:30%;background:radial-gradient(60% 100% at 50% 100%,rgba(255,140,60,.22),transparent 70%)}
+.stars{position:absolute;inset:0 0 50% 0;background-image:radial-gradient(1px 1px at 12% 20%,#fff8,transparent),radial-gradient(1px 1px at 33% 12%,#fff6,transparent),radial-gradient(1px 1px at 58% 25%,#fff7,transparent),radial-gradient(1px 1px at 76% 9%,#fff5,transparent),radial-gradient(1px 1px at 88% 30%,#fff6,transparent),radial-gradient(1px 1px at 22% 38%,#fff4,transparent)}
+.skyline{position:absolute;left:0;right:0;top:41%;height:12%;opacity:.9}
+.ground{position:absolute;left:-50%;right:-50%;top:52.6%;height:140%;transform-origin:50% 0;transform:perspective(380px) rotateX(78deg);background:
+  linear-gradient(90deg,transparent 0 40.6%,#cfcfcf 40.6% 40.85%,transparent 40.85% 59.15%,#cfcfcf 59.15% 59.4%,transparent 59.4%),
+  linear-gradient(90deg,#08090b 0 30%,#16171b 30% 70%,#08090b 70%)}
+.lanes{position:absolute;left:-50%;right:-50%;top:52.6%;height:140%;transform-origin:50% 0;transform:perspective(380px) rotateX(78deg);background:repeating-linear-gradient(180deg,transparent 0 34px,#f4f1e6 34px 56px);background-size:100% 56px;-webkit-mask:linear-gradient(90deg,transparent 49.85%,#000 49.85% 50.15%,transparent 50.15%);mask:linear-gradient(90deg,transparent 49.85%,#000 49.85% 50.15%,transparent 50.15%);animation:drive .3s linear infinite}
+@keyframes drive{to{background-position:0 56px}}
+.fog{position:absolute;left:0;right:0;top:50%;height:12%;background:linear-gradient(transparent,rgba(30,28,40,.7),transparent)}
+.headlights{position:absolute;left:0;right:0;bottom:0;height:45%;background:radial-gradient(45% 80% at 50% 100%,rgba(255,240,200,.16),transparent 70%)}
+.car{position:absolute;left:50%;top:53%;width:22%;transform:translate(-50%,-50%);animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:translate(-46%,-50%)}}
+.vignette{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(0,0,0,.55))}
+/* "before" treatment: dull, soft, washed */
+.before-fx{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0);backdrop-filter:grayscale(.75) blur(1.2px) contrast(.8) brightness(.85);-webkit-backdrop-filter:grayscale(.75) blur(1.2px) contrast(.8) brightness(.85)}
+.before-fx::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px)}
+/* HUD = after */
+.hud{position:absolute;inset:0;clip-path:inset(0 0 0 var(--pos));font-family:var(--mono);color:#fff;pointer-events:none}
+.hud .tl,.hud .tr,.hud .bl,.hud .br{position:absolute;display:flex;align-items:center;gap:8px;font-size:clamp(9px,1.25vw,14px);letter-spacing:.04em}
+.hud .tl{top:4.5%;right:3.5%;background:rgba(0,0,0,.45);padding:.5em .8em;border-radius:8px;border:1px solid rgba(255,255,255,.12)}
+.hud .tl b{color:var(--rec)}
+.hud .tr{top:calc(4.5% + 3.2em);right:3.5%;color:#cfd3da}
+.hud .bl{bottom:5%;right:19%;background:rgba(0,0,0,.55);padding:.45em .8em;border-radius:6px;text-shadow:0 1px 2px #000}
+.hud .br{bottom:4.5%;right:3.5%;flex-direction:column;align-items:flex-end;gap:0}
+.hud .speed{font:700 clamp(26px,5vw,62px)/1 var(--display);letter-spacing:-.03em}
+.hud .unit{font-size:clamp(9px,1.1vw,13px);color:#cfd3da}
+.platewrap{position:absolute;left:50%;top:53%;width:22%;aspect-ratio:220/120;transform:translate(-50%,-50%);animation:sway 6s ease-in-out infinite}
+.plate{position:absolute;left:37%;width:26%;top:62%;height:18%}
+.plate i{position:absolute;width:22%;height:40%;border:2px solid var(--amber)}
+.plate i:nth-child(1){left:-8%;top:-22%;border-right:0;border-bottom:0}
+.plate i:nth-child(2){right:-8%;top:-22%;border-left:0;border-bottom:0}
+.plate i:nth-child(3){left:-8%;bottom:-22%;border-right:0;border-top:0}
+.plate i:nth-child(4){right:-8%;bottom:-22%;border-left:0;border-top:0}
+.plate span{position:absolute;left:50%;top:calc(100% + 45%);transform:translateX(-50%);white-space:nowrap;background:var(--amber);color:#111;font:700 clamp(8px,1vw,12px)/1 var(--mono);padding:.45em .6em;border-radius:5px}
+.crash{position:absolute;left:50%;top:22%;transform:translateX(-50%);background:var(--rec);color:#fff;font:700 clamp(10px,1.3vw,15px)/1 var(--mono);letter-spacing:.12em;padding:.7em 1em;border-radius:8px;opacity:0;animation:crash 9s ease-in-out infinite 3s;box-shadow:0 0 40px rgba(255,59,48,.5)}
+@keyframes crash{0%,8%{opacity:0;transform:translate(-50%,-6px)}10%,22%{opacity:1;transform:translate(-50%,0)}26%,100%{opacity:0}}
+.hud .scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px)}
+/* labels + handle */
+.ba .lbl{position:absolute;bottom:-1px;font:600 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:9px 12px;background:rgba(7,8,10,.75);border:1px solid var(--line2);border-bottom:0;pointer-events:none}
+.ba .lbl.l{left:24px;border-radius:8px 8px 0 0;color:var(--mut)}
+.ba .lbl.r{right:24px;border-radius:8px 8px 0 0;color:var(--fg)}
+.ba .lbl.r::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--rec);margin-right:8px;vertical-align:1px}
+.handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 18px rgba(255,255,255,.6);pointer-events:none}
+.handle::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;transform:translate(-50%,-50%);border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/22px no-repeat;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba input:focus-visible + .handle::after{outline:3px solid var(--amber);outline-offset:3px}
+@media (max-width:640px){
+  .ba{aspect-ratio:4/5;border-radius:16px;margin-top:44px}
+  .car,.platewrap{width:44%}
+  .hud .bl{display:none}
+  .hud .tl,.hud .tr{font-size:11px}
+  .hud .br{bottom:9%}
+  .ba .lbl{font-size:9px;padding:7px 9px}
+  .ba .lbl.l{left:12px}.ba .lbl.r{right:12px}
+  .nav .btn{height:36px;padding:0 14px;font-size:13px}
+}
+.hint{margin-top:18px;color:var(--dim);font:500 12px var(--mono);letter-spacing:.08em}
 
-section{padding:min(10vh,88px) 0;border-top:1px solid var(--line)}
-.lede{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
-@media(max-width:780px){.lede{grid-template-columns:1fr;gap:28px}}
-.lede h2{font-size:clamp(26px,3vw,34px);max-width:11ch}
-.lede .body p{color:#CBD5E1;max-width:60ch;margin:0 0 16px}
-.facts{display:flex;gap:40px;margin-top:30px;flex-wrap:wrap}
-.facts div b{display:block;font-family:var(--disp);font-size:15px;margin-bottom:4px}
-.facts div span{color:var(--mute);font-size:14px}
+/* DITHER BAND */
+.dither{height:120px;background-image:radial-gradient(circle,rgba(255,255,255,.22) 1px,transparent 1.4px);background-size:6px 6px;-webkit-mask:linear-gradient(transparent,#000 50%,transparent);mask:linear-gradient(transparent,#000 50%,transparent);opacity:.5}
 
-.plist{display:flex;flex-direction:column}
-.prow{display:grid;grid-template-columns:28px 1.1fr auto 1.4fr;gap:26px;align-items:start;padding:28px 0;border-top:1px solid var(--line)}
-.plist .prow:first-child{border-top:0}
-@media(max-width:780px){.prow{grid-template-columns:20px 1fr;row-gap:8px}.prow .status,.prow .desc{grid-column:2}}
-.dot{width:11px;height:11px;border-radius:3px;margin-top:8px}
-.prow h3{font-size:22px}
-.prow .status{font-size:13px;color:var(--mute);white-space:nowrap;padding-top:4px}
-.prow .desc{color:#CBD5E1;max-width:46ch;font-size:15.5px}
-.prow .desc a{color:var(--paper);text-decoration-color:var(--mute)}
-.prow .motto{display:block;font-family:var(--disp);font-weight:600;color:var(--paper);font-size:16px;margin-bottom:8px}
-.prow .store{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:18px}
-.prow .store .badge{display:inline-block;line-height:0;transition:transform .25s}
-.prow .store .badge:hover{transform:translateY(-2px)}
-.prow .store .badge img{height:44px;width:auto;display:block}
-.prow .store .soon{font-size:13.5px;color:var(--mute)}
-.prow .links{margin-top:12px;font-size:13.5px;color:var(--mute)}
-.prow .links a{color:var(--mute)}
+/* EXPLODED */
+.explode{height:320vh}
+.explode .sticky{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
+.explode .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;width:100%}
+.stage{position:relative;height:min(78vh,720px);perspective:1800px;display:grid;place-items:center}
+.stack{position:relative;width:min(240px,48vw);aspect-ratio:9/19.5;transform-style:preserve-3d;transform:translateY(70px) rotateX(58deg) rotateZ(-32deg);--p:0}
+.layer{position:absolute;inset:0;border-radius:34px;transform-style:preserve-3d;transform:translateZ(calc(var(--i) * var(--p) * 58px));transition:transform .08s linear;overflow:hidden}
+.layer.body{background:linear-gradient(135deg,#2a2e36,#121418);border:1px solid #3a3f48;box-shadow:0 0 0 6px #0b0c0f,0 60px 80px rgba(0,0,0,.7)}
+.layer.body .grid9{position:absolute;inset:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:start}
+.layer.body .grid9 span{aspect-ratio:9/12;border-radius:6px;background:linear-gradient(160deg,#1d2431,#0d1016);border:1px solid #252b36}
+.layer.sensor{background:rgba(255,59,48,.06);border:1px solid rgba(255,59,48,.5)}
+.layer.sensor svg{position:absolute;left:8%;right:8%;top:40%;width:84%}
+.layer.cam{background:linear-gradient(#0b1220 0 48%,#16171b 48%);border:1px solid #2b3240}
+.layer.cam::before{content:"";position:absolute;left:46%;width:8%;top:48%;bottom:0;background:repeating-linear-gradient(180deg,#eee 0 14px,transparent 14px 30px);clip-path:polygon(45% 0,55% 0,100% 100%,0 100%)}
+.layer.cam::after{content:"";position:absolute;left:0;right:0;top:44%;height:10%;background:radial-gradient(50% 100% at 50% 100%,rgba(255,140,60,.35),transparent)}
+.layer.plate2{border:1px dashed rgba(255,178,36,.55);background:rgba(255,178,36,.04)}
+.layer.plate2 .pbox{position:absolute;left:34%;right:34%;top:56%;height:6%;border:2px solid var(--amber);border-radius:3px}
+.layer.plate2 .pbox::after{content:"GJ 05 AB 1234";position:absolute;left:50%;bottom:140%;transform:translateX(-50%);background:var(--amber);color:#111;font:700 9px/1 var(--mono);padding:4px 5px;border-radius:3px;white-space:nowrap}
+.layer.hud2{border:1px solid rgba(255,255,255,.35);background:linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,.02))}
+.layer.hud2 .r{position:absolute;top:18px;left:16px;font:700 10px var(--mono);color:#fff;display:flex;gap:6px;align-items:center}
+.layer.hud2 .r::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rec)}
+.layer.hud2 .s{position:absolute;bottom:22px;right:18px;font:700 34px/1 var(--display);color:#fff}
+.layer.hud2 .g{position:absolute;bottom:26px;left:16px;font:600 8px/1.4 var(--mono);color:#dfe3ea}
+.feats{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:4px}
+.feats li{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line);opacity:.28;transform:translateX(12px);transition:opacity .4s,transform .4s}
+.feats li.on{opacity:1;transform:none}
+.feats .n{font:600 12px var(--mono);color:var(--dim);padding-top:3px}
+.feats li.on .n{color:var(--rec)}
+.feats h3{font-size:18px;font-weight:600;margin-bottom:4px}
+.feats p{margin:0;color:var(--mut);font-size:14.5px;line-height:1.5}
+@media (max-width:900px){
+  .explode{height:auto}
+  .explode .sticky{position:relative;height:auto;padding:100px 0}
+  .explode .grid{grid-template-columns:1fr}
+  .stage{height:520px}
+  .stack{--p:1 !important}
+  .feats li{opacity:1;transform:none}
+}
 
-.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-@media(max-width:780px){.cgrid{grid-template-columns:1fr}}
-.cgrid>div{background:var(--ink);padding:30px}
-.cgrid h3{font-size:18px;margin-bottom:10px}
-.cgrid p{color:var(--mute);margin:0;font-size:14.5px}
+/* CRASH TIMELINE */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px 24px;overflow:hidden}
+.step::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.07) 1px,transparent 1.3px);background-size:5px 5px;-webkit-mask:linear-gradient(160deg,#000,transparent 60%);mask:linear-gradient(160deg,#000,transparent 60%)}
+.step .t{font:600 12px var(--mono);color:var(--rec);letter-spacing:.06em}
+.step h3{font-size:20px;margin:14px 0 8px;font-weight:600}
+.step p{margin:0;color:var(--mut);font-size:15px}
+.step .bar{height:3px;border-radius:2px;background:var(--line);margin-top:22px;overflow:hidden}
+.step .bar i{display:block;height:100%;width:0;background:var(--rec);transition:width 1s ease}
+.reveal.in .step .bar i{width:100%}
+.reveal.in .step:nth-child(2) .bar i{transition-delay:.35s}
+.reveal.in .step:nth-child(3) .bar i{transition-delay:.7s}
+.reveal.in .step:nth-child(4) .bar i{transition-delay:1.05s}
+.note{margin-top:22px;color:var(--dim);font-size:13px;max-width:760px}
+@media (max-width:900px){.timeline{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.timeline{grid-template-columns:1fr}}
 
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
-@media(max-width:780px){.contact{grid-template-columns:1fr}}
-.contact h2{font-size:clamp(30px,4vw,44px);max-width:12ch}
-.mail{font-family:var(--disp);font-size:clamp(22px,3vw,30px);text-decoration:none;display:inline-block;border-bottom:1px solid var(--line);padding-bottom:6px;transition:border-color .3s}
-.mail:hover{border-color:var(--paper)}
-.contact .meta{color:var(--mute);font-size:14.5px;margin-top:14px}
+/* PROMISES */
+.promises{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.promises div{padding:38px 26px;border-left:1px solid var(--line)}
+.promises div:first-child{border-left:0}
+.promises b{display:block;font:600 clamp(30px,3.6vw,44px)/1 var(--display);letter-spacing:-.03em;margin-bottom:10px}
+.promises span{color:var(--mut);font-size:14px}
+@media (max-width:820px){.promises{grid-template-columns:1fr 1fr}.promises div:nth-child(3){border-left:0}.promises div{border-top:1px solid var(--line)}.promises div:nth-child(-n+2){border-top:0}}
 
-footer{padding:34px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:13.5px}
-footer .brand b{font-size:14px}
-@media(prefers-reduced-motion:reduce){.fac path{opacity:1;transform:none;transition:none}.btn,.nl a::after{transition:none}}
+/* PRICING */
+.price{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.pcard{background:linear-gradient(160deg,#15181e,#0c0e12);border:1px solid var(--line2);border-radius:24px;padding:36px;position:relative;overflow:hidden}
+.pcard::after{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(rgba(255,59,48,.25),transparent 70%)}
+.pcard .app{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.pcard .app img{width:56px;height:56px;border-radius:14px}
+.pcard .amt{font:700 64px/1 var(--display);letter-spacing:-.04em}
+.pcard .amt small{font:500 18px var(--body);color:var(--mut);letter-spacing:0}
+.pcard ul{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:12px}
+.pcard li{display:flex;gap:12px;color:#d5d9e0;font-size:15px}
+.pcard li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:rgba(61,220,132,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233ddc84' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+.fine{color:var(--dim);font-size:13px;margin:0}
+@media (max-width:900px){.price{grid-template-columns:1fr}}
+
+/* COMPANY */
+.company{display:grid;grid-template-columns:1.1fr .9fr;gap:64px}
+.company p{color:#c4c9d2}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:30px}
+.facts div{background:var(--bg);padding:18px}
+.facts small{display:block;font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.people{display:grid;gap:14px;align-content:start}
+.person{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:600 16px var(--display);background:linear-gradient(135deg,#2a2f38,#15181d);border:1px solid var(--line2)}
+.person b{display:block;font-weight:600}
+.person span{color:var(--mut);font-size:14px}
+.products{display:grid;grid-template-columns:1fr;gap:16px;margin-top:56px}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.prod .st{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:6px 9px;border-radius:6px;display:inline-block;margin-bottom:16px}
+.st.live{background:rgba(61,220,132,.12);color:var(--ok)}
+.st.dev{background:rgba(255,178,36,.12);color:var(--amber)}
+.prod h3{font-size:24px;margin-bottom:8px}
+.prod p{color:var(--mut);margin:0 0 16px}
+.prod .links a{color:var(--fg);font-size:14px;margin-right:16px;text-decoration:none;border-bottom:1px solid var(--line2)}
+.prod .links a:hover{border-color:var(--fg)}
+.what{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.what div{border:1px solid var(--line);border-radius:20px;padding:26px}
+.what h3{font-size:18px;margin-bottom:6px}
+.what p{margin:0;color:var(--mut);font-size:15px}
+@media (max-width:900px){.company,.products,.what{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr 1fr}}
+
+/* CONTACT + FOOTER */
+.contact{text-align:center;padding:140px 0}
+.contact h2{font-size:clamp(44px,8vw,110px);font-weight:700}
+.contact a.mail{display:inline-block;margin-top:26px;font:500 clamp(16px,2.4vw,26px) var(--mono);text-decoration:none;border-bottom:2px solid var(--rec);padding-bottom:4px}
+footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer nav a{margin-left:20px;text-decoration:none}
+footer nav a:hover{color:var(--fg)}
+@media (max-width:600px){footer nav a{margin:0 16px 0 0}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .stack{--p:1 !important}
+  .feats li{opacity:1;transform:none}
+  .crash{opacity:1}
+}
 </style>
 </head>
 <body>
 
-<nav>
-  <a class="brand" href="#"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAuMCAxNjAuMCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiPjxkZWZzPjxjbGlwUGF0aCBpZD0ibSI+PHBhdGggZD0iTTczLjYyMjg1NzE0Mjg1NzEzIDEyNS4zODRWMTEwLjAwOEwxMTcuMTQ2ODU3MTQyODU3MTMgNTUuMkwxMTYuMDMwODU3MTQyODU3MTMgNTMuNzEySDc1LjM1ODg1NzE0Mjg1NzEzVjM0Ljg2NDAwMDAwMDAwMDAwNEgxNDYuNDEwODU3MTQyODU3MTRWNTAuMjM5OTk5OTk5OTk5OTk1TDEwMi43NjI4NTcxNDI4NTcxMyAxMDUuMDQ4TDEwMy44Nzg4NTcxNDI4NTcxMyAxMDYuNTM2SDE0NS45MTQ4NTcxNDI4NTcxM1YxMjUuMzg0WiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxwYXRoIGQ9Ik02Mi40ODA1NzE0Mjg1NzE0MyAxMjcuODY0UTQ5LjcwODU3MTQyODU3MTQzIDEyNy44NjQgNDAuNTMyNTcxNDI4NTcxNDMgMTIzLjU4NjAwMDAwMDAwMDAxUTMxLjM1NjU3MTQyODU3MTQyOCAxMTkuMzA4IDI1LjUyODU3MTQyODU3MTQzIDExMi4zNjRRMTkuNzAwNTcxNDI4NTcxNDMgMTA1LjQyIDE2Ljk3MjU3MTQyODU3MTQyOCA5Ny4yMzU5OTk5OTk5OTk5OVExNC4yNDQ1NzE0Mjg1NzE0MyA4OS4wNTE5OTk5OTk5OTk5OSAxNC4yNDQ1NzE0Mjg1NzE0MyA4MS4yNDAwMDAwMDAwMDAwMVY3OC41MTJRMTQuMjQ0NTcxNDI4NTcxNDMgNzAuMDggMTcuMDk2NTcxNDI4NTcxNDMgNjEuODMzOTk5OTk5OTk5OTk2UTE5Ljk0ODU3MTQyODU3MTQzIDUzLjU4Nzk5OTk5OTk5OTk5NCAyNS43MTQ1NzE0Mjg1NzE0MzIgNDYuODkxOTk5OTk5OTk5OTk2UTMxLjQ4MDU3MTQyODU3MTQzIDQwLjE5NiA0MC4xNjA1NzE0Mjg1NzE0MyAzNi4xNjZRNDguODQwNTcxNDI4NTcxNDMgMzIuMTM1OTk5OTk5OTk5OTk2IDYwLjQ5NjU3MTQyODU3MTQzIDMyLjEzNTk5OTk5OTk5OTk5NlE3My4wMjA1NzE0Mjg1NzE0MyAzMi4xMzU5OTk5OTk5OTk5OTYgODIuNjMwNTcxNDI4NTcxNDMgMzYuNzI0UTkyLjI0MDU3MTQyODU3MTQzIDQxLjMxMiA5OC4wNjg1NzE0Mjg1NzE0MyA0OS40MzRRMTAzLjg5NjU3MTQyODU3MTQzIDU3LjU1NiAxMDQuODg4NTcxNDI4NTcxNDIgNjguMjJIODEuODI0NTcxNDI4NTcxNDNRODEuMDgwNTcxNDI4NTcxNDMgNjQuMTI4IDc4LjIyODU3MTQyODU3MTQzIDYwLjg0MlE3NS4zNzY1NzE0Mjg1NzE0MiA1Ny41NTYgNzAuODUwNTcxNDI4NTcxNDMgNTUuNjM0UTY2LjMyNDU3MTQyODU3MTQzIDUzLjcxMiA2MC40OTY1NzE0Mjg1NzE0MyA1My43MTJRNTQuOTE2NTcxNDI4NTcxNDMgNTMuNzEyIDUwLjYzODU3MTQyODU3MTQzIDU1LjYzNFE0Ni4zNjA1NzE0Mjg1NzE0MyA1Ny41NTYgNDMuNDQ2NTcxNDI4NTcxNDMgNjEuMDg5OTk5OTk5OTk5OTk2UTQwLjUzMjU3MTQyODU3MTQzIDY0LjYyNCAzOS4wNDQ1NzE0Mjg1NzE0MyA2OS40NlEzNy41NTY1NzE0Mjg1NzE0MyA3NC4yOTU5OTk5OTk5OTk5OSAzNy41NTY1NzE0Mjg1NzE0MyA4MC4wUTM3LjU1NjU3MTQyODU3MTQzIDg1LjcwNDAwMDAwMDAwMDAxIDM5LjE2ODU3MTQyODU3MTQzIDkwLjYwMlE0MC43ODA1NzE0Mjg1NzE0MzQgOTUuNSA0My44ODA1NzE0Mjg1NzE0MyA5OS4xNThRNDYuOTgwNTcxNDI4NTcxNDMgMTAyLjgxNiA1MS42OTI1NzE0Mjg1NzE0MjYgMTA0LjhRNTYuNDA0NTcxNDI4NTcxNDMgMTA2Ljc4Mzk5OTk5OTk5OTk5IDYyLjQ4MDU3MTQyODU3MTQzIDEwNi43ODM5OTk5OTk5OTk5OVE3MC4xNjg1NzE0Mjg1NzE0MyAxMDYuNzgzOTk5OTk5OTk5OTkgNzUuNzQ4NTcxNDI4NTcxNDIgMTAzLjU2UTc5LjU5MjU3MTQyODU3MTQzIDEwMS4zMjggODEuODI0NTcxNDI4NTcxNDMgOTguMTA0VjkzLjM5Mkg2MC4wMDA1NzE0Mjg1NzE0MjZWNzcuMjcxOTk5OTk5OTk5OTlIMTEwLjM0NDU3MTQyODU3MTQzVjkzLjM5MkgxMDIuOTA0NTcxNDI4NTcxNDNWMTA3LjUyNzk5OTk5OTk5OTk5UTk3LjIwMDU3MTQyODU3MTQ0IDExNy4zMjQgODYuNzIyNTcxNDI4NTcxNDMgMTIyLjU5NFE3Ni4yNDQ1NzE0Mjg1NzE0MyAxMjcuODY0IDYyLjQ4MDU3MTQyODU3MTQzIDEyNy44NjRaIiBmaWxsPSIjMEVBNUU5Ii8+PHBhdGggZD0iTTczLjYyMjg1NzE0Mjg1NzEzIDEyNS4zODRWMTEwLjAwOEwxMTcuMTQ2ODU3MTQyODU3MTMgNTUuMkwxMTYuMDMwODU3MTQyODU3MTMgNTMuNzEySDc1LjM1ODg1NzE0Mjg1NzEzVjM0Ljg2NDAwMDAwMDAwMDAwNEgxNDYuNDEwODU3MTQyODU3MTRWNTAuMjM5OTk5OTk5OTk5OTk1TDEwMi43NjI4NTcxNDI4NTcxMyAxMDUuMDQ4TDEwMy44Nzg4NTcxNDI4NTcxMyAxMDYuNTM2SDE0NS45MTQ4NTcxNDI4NTcxM1YxMjUuMzg0WiIgZmlsbD0iI0Y0M0Y1RSIvPjxwYXRoIGQ9Ik02Mi40ODA1NzE0Mjg1NzE0MyAxMjcuODY0UTQ5LjcwODU3MTQyODU3MTQzIDEyNy44NjQgNDAuNTMyNTcxNDI4NTcxNDMgMTIzLjU4NjAwMDAwMDAwMDAxUTMxLjM1NjU3MTQyODU3MTQyOCAxMTkuMzA4IDI1LjUyODU3MTQyODU3MTQzIDExMi4zNjRRMTkuNzAwNTcxNDI4NTcxNDMgMTA1LjQyIDE2Ljk3MjU3MTQyODU3MTQyOCA5Ny4yMzU5OTk5OTk5OTk5OVExNC4yNDQ1NzE0Mjg1NzE0MyA4OS4wNTE5OTk5OTk5OTk5OSAxNC4yNDQ1NzE0Mjg1NzE0MyA4MS4yNDAwMDAwMDAwMDAwMVY3OC41MTJRMTQuMjQ0NTcxNDI4NTcxNDMgNzAuMDggMTcuMDk2NTcxNDI4NTcxNDMgNjEuODMzOTk5OTk5OTk5OTk2UTE5Ljk0ODU3MTQyODU3MTQzIDUzLjU4Nzk5OTk5OTk5OTk5NCAyNS43MTQ1NzE0Mjg1NzE0MzIgNDYuODkxOTk5OTk5OTk5OTk2UTMxLjQ4MDU3MTQyODU3MTQzIDQwLjE5NiA0MC4xNjA1NzE0Mjg1NzE0MyAzNi4xNjZRNDguODQwNTcxNDI4NTcxNDMgMzIuMTM1OTk5OTk5OTk5OTk2IDYwLjQ5NjU3MTQyODU3MTQzIDMyLjEzNTk5OTk5OTk5OTk5NlE3My4wMjA1NzE0Mjg1NzE0MyAzMi4xMzU5OTk5OTk5OTk5OTYgODIuNjMwNTcxNDI4NTcxNDMgMzYuNzI0UTkyLjI0MDU3MTQyODU3MTQzIDQxLjMxMiA5OC4wNjg1NzE0Mjg1NzE0MyA0OS40MzRRMTAzLjg5NjU3MTQyODU3MTQzIDU3LjU1NiAxMDQuODg4NTcxNDI4NTcxNDIgNjguMjJIODEuODI0NTcxNDI4NTcxNDNRODEuMDgwNTcxNDI4NTcxNDMgNjQuMTI4IDc4LjIyODU3MTQyODU3MTQzIDYwLjg0MlE3NS4zNzY1NzE0Mjg1NzE0MiA1Ny41NTYgNzAuODUwNTcxNDI4NTcxNDMgNTUuNjM0UTY2LjMyNDU3MTQyODU3MTQzIDUzLjcxMiA2MC40OTY1NzE0Mjg1NzE0MyA1My43MTJRNTQuOTE2NTcxNDI4NTcxNDMgNTMuNzEyIDUwLjYzODU3MTQyODU3MTQzIDU1LjYzNFE0Ni4zNjA1NzE0Mjg1NzE0MyA1Ny41NTYgNDMuNDQ2NTcxNDI4NTcxNDMgNjEuMDg5OTk5OTk5OTk5OTk2UTQwLjUzMjU3MTQyODU3MTQzIDY0LjYyNCAzOS4wNDQ1NzE0Mjg1NzE0MyA2OS40NlEzNy41NTY1NzE0Mjg1NzE0MyA3NC4yOTU5OTk5OTk5OTk5OSAzNy41NTY1NzE0Mjg1NzE0MyA4MC4wUTM3LjU1NjU3MTQyODU3MTQzIDg1LjcwNDAwMDAwMDAwMDAxIDM5LjE2ODU3MTQyODU3MTQzIDkwLjYwMlE0MC43ODA1NzE0Mjg1NzE0MzQgOTUuNSA0My44ODA1NzE0Mjg1NzE0MyA5OS4xNThRNDYuOTgwNTcxNDI4NTcxNDMgMTAyLjgxNiA1MS42OTI1NzE0Mjg1NzE0MjYgMTA0LjhRNTYuNDA0NTcxNDI4NTcxNDMgMTA2Ljc4Mzk5OTk5OTk5OTk5IDYyLjQ4MDU3MTQyODU3MTQzIDEwNi43ODM5OTk5OTk5OTk5OVE3MC4xNjg1NzE0Mjg1NzE0MyAxMDYuNzgzOTk5OTk5OTk5OTkgNzUuNzQ4NTcxNDI4NTcxNDIgMTAzLjU2UTc5LjU5MjU3MTQyODU3MTQzIDEwMS4zMjggODEuODI0NTcxNDI4NTcxNDMgOTguMTA0VjkzLjM5Mkg2MC4wMDA1NzE0Mjg1NzE0MjZWNzcuMjcxOTk5OTk5OTk5OTlIMTEwLjM0NDU3MTQyODU3MTQzVjkzLjM5MkgxMDIuOTA0NTcxNDI4NTcxNDNWMTA3LjUyNzk5OTk5OTk5OTk5UTk3LjIwMDU3MTQyODU3MTQ0IDExNy4zMjQgODYuNzIyNTcxNDI4NTcxNDMgMTIyLjU5NFE3Ni4yNDQ1NzE0Mjg1NzE0MyAxMjcuODY0IDYyLjQ4MDU3MTQyODU3MTQzIDEyNy44NjRaIiBmaWxsPSIjRDI0RTczIiBjbGlwLXBhdGg9InVybCgjbSkiLz48L3N2Zz4=" alt=""><b>Gen-Z Digital</b></a>
-  <div class="nl"><a href="#about">About</a><a href="#work">Work</a><a href="#do">What we do</a><a href="#contact" class="btn">Get in touch</a></div>
-</nav>
-
-<header class="hero"><div class="wrap hgrid">
-  <div>
-    <h1>Software for people who grew up online.</h1>
-    <p class="sub">Gen-Z Digital is a small studio in India building consumer apps — starting with Focus Cam, a dashcam app that watches the road for you and is now on the App Store, and a tool for reading the Indian stock market.</p>
-    <div class="cta"><a class="btn" href="#contact">Get in touch</a><a class="btn ghost" href="#work">See what we're building</a></div>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="/assets/gz-mark.svg" alt="">Gen-Z Digital</a>
+    <ul>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#crash">Crash safety</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#company">Company</a></li>
+    </ul>
+    <a class="btn primary" href="#download">Get Focus Cam</a>
   </div>
-  <div class="fac" id="fac">
-    <div class="logocard"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAuMCAyNTAuMCIgd2lkdGg9IjM2MCIgaGVpZ2h0PSIyNTAiPjxkZWZzPjxjbGlwUGF0aCBpZD0ibSI+PHBhdGggZD0iTTE3NC4yNCAxMTAuOTkxOTk5OTk5OTk5OTlWOTcuMTAzOTk5OTk5OTk5OThMMjEzLjU1MiA0Ny41OTk5OTk5OTk5OTk5OUwyMTIuNTQzOTk5OTk5OTk5OTggNDYuMjU1OTk5OTk5OTk5OTg2SDE3NS44MDhWMjkuMjMxOTk5OTk5OTk5OTg1SDIzOS45ODM5OTk5OTk5OTk5OFY0My4xMTk5OTk5OTk5OTk5OUwyMDAuNTYgOTIuNjI0TDIwMS41Njc5OTk5OTk5OTk5OCA5My45Njc5OTk5OTk5OTk5OUgyMzkuNTM2VjExMC45OTE5OTk5OTk5OTk5OVoiLz48L2NsaXBQYXRoPjwvZGVmcz48cGF0aCBkPSJNMTY0LjE3NiAxMTMuMjMxOTk5OTk5OTk5OTlRMTUyLjY0MDAwMDAwMDAwMDAxIDExMy4yMzE5OTk5OTk5OTk5OSAxNDQuMzUyIDEwOS4zNjhRMTM2LjA2NCAxMDUuNTAzOTk5OTk5OTk5OTkgMTMwLjggOTkuMjMyUTEyNS41MzYgOTIuOTYgMTIzLjA3MiA4NS41Njc5OTk5OTk5OTk5OFExMjAuNjA4IDc4LjE3NTk5OTk5OTk5OTk5IDEyMC42MDggNzEuMTE5OTk5OTk5OTk5OTlWNjguNjU1OTk5OTk5OTk5OTlRMTIwLjYwOCA2MS4wMzk5OTk5OTk5OTk5OSAxMjMuMTg0IDUzLjU5MTk5OTk5OTk5OTk5UTEyNS43NiA0Ni4xNDM5OTk5OTk5OTk5OSAxMzAuOTY4MDAwMDAwMDAwMDIgNDAuMDk1OTk5OTk5OTk5OTlRMTM2LjE3NjAwMDAwMDAwMDAyIDM0LjA0Nzk5OTk5OTk5OTk5IDE0NC4wMTYwMDAwMDAwMDAwMiAzMC40MDc5OTk5OTk5OTk5ODdRMTUxLjg1NiAyNi43Njc5OTk5OTk5OTk5ODYgMTYyLjM4NDAwMDAwMDAwMDAxIDI2Ljc2Nzk5OTk5OTk5OTk4NlExNzMuNjk2IDI2Ljc2Nzk5OTk5OTk5OTk4NiAxODIuMzc2IDMwLjkxMTk5OTk5OTk5OTk4NVExOTEuMDU2IDM1LjA1NTk5OTk5OTk5OTk4IDE5Ni4zMiA0Mi4zOTE5OTk5OTk5OTk5OFEyMDEuNTg0IDQ5LjcyNzk5OTk5OTk5OTk5IDIwMi40ODAwMDAwMDAwMDAwMiA1OS4zNTk5OTk5OTk5OTk5OUgxODEuNjQ4MDAwMDAwMDAwMDJRMTgwLjk3NiA1NS42NjM5OTk5OTk5OTk5OSAxNzguNCA1Mi42OTU5OTk5OTk5OTk5ODRRMTc1LjgyNCA0OS43Mjc5OTk5OTk5OTk5OSAxNzEuNzM2IDQ3Ljk5MTk5OTk5OTk5OTk5UTE2Ny42NDggNDYuMjU1OTk5OTk5OTk5OTg2IDE2Mi4zODQwMDAwMDAwMDAwMSA0Ni4yNTU5OTk5OTk5OTk5ODZRMTU3LjM0NCA0Ni4yNTU5OTk5OTk5OTk5ODYgMTUzLjQ4MDAwMDAwMDAwMDAyIDQ3Ljk5MTk5OTk5OTk5OTk5UTE0OS42MTYgNDkuNzI3OTk5OTk5OTk5OTkgMTQ2Ljk4NCA1Mi45MTk5OTk5OTk5OTk5OVExNDQuMzUyIDU2LjExMTk5OTk5OTk5OTk5IDE0My4wMDggNjAuNDc5OTk5OTk5OTk5OTlRMTQxLjY2NDAwMDAwMDAwMDAyIDY0Ljg0Nzk5OTk5OTk5OTk4IDE0MS42NjQwMDAwMDAwMDAwMiA2OS45OTk5OTk5OTk5OTk5OVExNDEuNjY0MDAwMDAwMDAwMDIgNzUuMTUxOTk5OTk5OTk5OTkgMTQzLjEyIDc5LjU3NlExNDQuNTc2IDgzLjk5OTk5OTk5OTk5OTk5IDE0Ny4zNzU5OTk5OTk5OTk5OCA4Ny4zMDM5OTk5OTk5OTk5OVExNTAuMTc2IDkwLjYwNzk5OTk5OTk5OTk5IDE1NC40MzIgOTIuMzk5OTk5OTk5OTk5OTlRMTU4LjY4OCA5NC4xOTIgMTY0LjE3NiA5NC4xOTJRMTcxLjEyIDk0LjE5MiAxNzYuMTYgOTEuMjc5OTk5OTk5OTk5OTlRMTc5LjYzMiA4OS4yNjM5OTk5OTk5OTk5OCAxODEuNjQ4MDAwMDAwMDAwMDIgODYuMzUxOTk5OTk5OTk5OTlWODIuMDk1OTk5OTk5OTk5OTlIMTYxLjkzNlY2Ny41MzU5OTk5OTk5OTk5OUgyMDcuNDA4MDAwMDAwMDAwMDJWODIuMDk1OTk5OTk5OTk5OTlIMjAwLjY4OFY5NC44NjM5OTk5OTk5OTk5OVExOTUuNTM2IDEwMy43MTE5OTk5OTk5OTk5OSAxODYuMDcyIDEwOC40NzE5OTk5OTk5OTk5OFExNzYuNjA4IDExMy4yMzE5OTk5OTk5OTk5OSAxNjQuMTc2IDExMy4yMzE5OTk5OTk5OTk5OVoiIGZpbGw9IiMwRUE1RTkiLz48cGF0aCBkPSJNMTc0LjI0IDExMC45OTE5OTk5OTk5OTk5OVY5Ny4xMDM5OTk5OTk5OTk5OEwyMTMuNTUyIDQ3LjU5OTk5OTk5OTk5OTk5TDIxMi41NDM5OTk5OTk5OTk5OCA0Ni4yNTU5OTk5OTk5OTk5ODZIMTc1LjgwOFYyOS4yMzE5OTk5OTk5OTk5ODVIMjM5Ljk4Mzk5OTk5OTk5OTk4VjQzLjExOTk5OTk5OTk5OTk5TDIwMC41NiA5Mi42MjRMMjAxLjU2Nzk5OTk5OTk5OTk4IDkzLjk2Nzk5OTk5OTk5OTk5SDIzOS41MzZWMTEwLjk5MTk5OTk5OTk5OTk5WiIgZmlsbD0iI0Y0M0Y1RSIvPjxwYXRoIGQ9Ik0xNjQuMTc2IDExMy4yMzE5OTk5OTk5OTk5OVExNTIuNjQwMDAwMDAwMDAwMDEgMTEzLjIzMTk5OTk5OTk5OTk5IDE0NC4zNTIgMTA5LjM2OFExMzYuMDY0IDEwNS41MDM5OTk5OTk5OTk5OSAxMzAuOCA5OS4yMzJRMTI1LjUzNiA5Mi45NiAxMjMuMDcyIDg1LjU2Nzk5OTk5OTk5OTk4UTEyMC42MDggNzguMTc1OTk5OTk5OTk5OTkgMTIwLjYwOCA3MS4xMTk5OTk5OTk5OTk5OVY2OC42NTU5OTk5OTk5OTk5OVExMjAuNjA4IDYxLjAzOTk5OTk5OTk5OTk5IDEyMy4xODQgNTMuNTkxOTk5OTk5OTk5OTlRMTI1Ljc2IDQ2LjE0Mzk5OTk5OTk5OTk5IDEzMC45NjgwMDAwMDAwMDAwMiA0MC4wOTU5OTk5OTk5OTk5OVExMzYuMTc2MDAwMDAwMDAwMDIgMzQuMDQ3OTk5OTk5OTk5OTkgMTQ0LjAxNjAwMDAwMDAwMDAyIDMwLjQwNzk5OTk5OTk5OTk4N1ExNTEuODU2IDI2Ljc2Nzk5OTk5OTk5OTk4NiAxNjIuMzg0MDAwMDAwMDAwMDEgMjYuNzY3OTk5OTk5OTk5OTg2UTE3My42OTYgMjYuNzY3OTk5OTk5OTk5OTg2IDE4Mi4zNzYgMzAuOTExOTk5OTk5OTk5OTg1UTE5MS4wNTYgMzUuMDU1OTk5OTk5OTk5OTggMTk2LjMyIDQyLjM5MTk5OTk5OTk5OTk4UTIwMS41ODQgNDkuNzI3OTk5OTk5OTk5OTkgMjAyLjQ4MDAwMDAwMDAwMDAyIDU5LjM1OTk5OTk5OTk5OTk5SDE4MS42NDgwMDAwMDAwMDAwMlExODAuOTc2IDU1LjY2Mzk5OTk5OTk5OTk5IDE3OC40IDUyLjY5NTk5OTk5OTk5OTk4NFExNzUuODI0IDQ5LjcyNzk5OTk5OTk5OTk5IDE3MS43MzYgNDcuOTkxOTk5OTk5OTk5OTlRMTY3LjY0OCA0Ni4yNTU5OTk5OTk5OTk5ODYgMTYyLjM4NDAwMDAwMDAwMDAxIDQ2LjI1NTk5OTk5OTk5OTk4NlExNTcuMzQ0IDQ2LjI1NTk5OTk5OTk5OTk4NiAxNTMuNDgwMDAwMDAwMDAwMDIgNDcuOTkxOTk5OTk5OTk5OTlRMTQ5LjYxNiA0OS43Mjc5OTk5OTk5OTk5OSAxNDYuOTg0IDUyLjkxOTk5OTk5OTk5OTk5UTE0NC4zNTIgNTYuMTExOTk5OTk5OTk5OTkgMTQzLjAwOCA2MC40Nzk5OTk5OTk5OTk5OVExNDEuNjY0MDAwMDAwMDAwMDIgNjQuODQ3OTk5OTk5OTk5OTggMTQxLjY2NDAwMDAwMDAwMDAyIDY5Ljk5OTk5OTk5OTk5OTk5UTE0MS42NjQwMDAwMDAwMDAwMiA3NS4xNTE5OTk5OTk5OTk5OSAxNDMuMTIgNzkuNTc2UTE0NC41NzYgODMuOTk5OTk5OTk5OTk5OTkgMTQ3LjM3NTk5OTk5OTk5OTk4IDg3LjMwMzk5OTk5OTk5OTk5UTE1MC4xNzYgOTAuNjA3OTk5OTk5OTk5OTkgMTU0LjQzMiA5Mi4zOTk5OTk5OTk5OTk5OVExNTguNjg4IDk0LjE5MiAxNjQuMTc2IDk0LjE5MlExNzEuMTIgOTQuMTkyIDE3Ni4xNiA5MS4yNzk5OTk5OTk5OTk5OVExNzkuNjMyIDg5LjI2Mzk5OTk5OTk5OTk4IDE4MS42NDgwMDAwMDAwMDAwMiA4Ni4zNTE5OTk5OTk5OTk5OVY4Mi4wOTU5OTk5OTk5OTk5OUgxNjEuOTM2VjY3LjUzNTk5OTk5OTk5OTk5SDIwNy40MDgwMDAwMDAwMDAwMlY4Mi4wOTU5OTk5OTk5OTk5OUgyMDAuNjg4Vjk0Ljg2Mzk5OTk5OTk5OTk5UTE5NS41MzYgMTAzLjcxMTk5OTk5OTk5OTk5IDE4Ni4wNzIgMTA4LjQ3MTk5OTk5OTk5OTk4UTE3Ni42MDggMTEzLjIzMTk5OTk5OTk5OTk5IDE2NC4xNzYgMTEzLjIzMTk5OTk5OTk5OTk5WiIgZmlsbD0iI0QyNEU3MyIgY2xpcC1wYXRoPSJ1cmwoI20pIi8+PHBhdGggZD0iTTY3LjIxNiAxNzguNjA4UTY0LjA4IDE3OC42MDggNjEuNzQ0IDE3Ny41Njc5OTk5OTk5OTk5OFE1OS40MDc5OTk5OTk5OTk5OTQgMTc2LjUyOCA1Ny44ODc5OTk5OTk5OTk5OSAxNzQuNzY4UTU2LjM2Nzk5OTk5OTk5OTk5NSAxNzMuMDA4IDU1LjYzMTk5OTk5OTk5OTk5IDE3MC44NjRRNTQuODk1OTk5OTk5OTk5OTk0IDE2OC43MiA1NC44OTU5OTk5OTk5OTk5OTQgMTY2LjU3NlYxNjUuODcyUTU0Ljg5NTk5OTk5OTk5OTk5NCAxNjMuNjY0IDU1LjYzMTk5OTk5OTk5OTk5IDE2MS41NTJRNTYuMzY3OTk5OTk5OTk5OTk1IDE1OS40NCA1Ny44NTU5OTk5OTk5OTk5OTUgMTU3LjcxMlE1OS4zNDM5OTk5OTk5OTk5OTQgMTU1Ljk4NCA2MS41NjggMTU0Ljk2UTYzLjc5MTk5OTk5OTk5OTk5NCAxNTMuOTM2IDY2LjcwNCAxNTMuOTM2UTY5Ljg3MiAxNTMuOTM2IDcyLjMwNCAxNTUuMTAzOTk5OTk5OTk5OThRNzQuNzM1OTk5OTk5OTk5OTkgMTU2LjI3MiA3Ni4yMDggMTU4LjMzNlE3Ny42Nzk5OTk5OTk5OTk5OSAxNjAuNCA3Ny45MDQgMTYzLjEySDcyLjY1NTk5OTk5OTk5OTk5UTcyLjQ2NCAxNjEuODQgNzEuNjQ4IDE2MC44OFE3MC44MzIgMTU5LjkyIDY5LjU2OCAxNTkuMzc1OTk5OTk5OTk5OThRNjguMzA0IDE1OC44MzIgNjYuNzA0IDE1OC44MzJRNjUuMTY3OTk5OTk5OTk5OTkgMTU4LjgzMiA2My45Njc5OTk5OTk5OTk5OSAxNTkuMzc1OTk5OTk5OTk5OThRNjIuNzY3OTk5OTk5OTk5OTk0IDE1OS45MiA2MS45MTk5OTk5OTk5OTk5OTUgMTYwLjkxMTk5OTk5OTk5OTk4UTYxLjA3MTk5OTk5OTk5OTk5NiAxNjEuOTA0IDYwLjY0IDE2My4yNjRRNjAuMjA4IDE2NC42MjQgNjAuMjA4IDE2Ni4yNTZRNjAuMjA4IDE2Ny45NTIgNjAuNjcyIDE2OS4zNDRRNjEuMTM1OTk5OTk5OTk5OTk2IDE3MC43MzYgNjIuMDMyIDE3MS43NDRRNjIuOTI4IDE3Mi43NTIgNjQuMjU2IDE3My4yOTZRNjUuNTg0IDE3My44NCA2Ny4yMTYgMTczLjg0UTY5LjM5MiAxNzMuODQgNzAuOTkxOTk5OTk5OTk5OTkgMTcyLjk0NFE3Mi4wMTU5OTk5OTk5OTk5OSAxNzIuMzY4IDcyLjY1NTk5OTk5OTk5OTk5IDE3MS41NjhWMTY5LjYxNTk5OTk5OTk5OTk5SDY2LjU0NFYxNjUuODRINzkuNDA4VjE2OS42MTU5OTk5OTk5OTk5OUg3Ny40ODhWMTczLjU4NFE3NS45ODQgMTc2LjAxNiA3My4zNDQgMTc3LjMxMlE3MC43MDQgMTc4LjYwOCA2Ny4yMTYgMTc4LjYwOFpNODIuNzk5OTk5OTk5OTk5OTggMTc4LjBWMTU0LjY0SDk3LjI2Mzk5OTk5OTk5OTk4VjE1OC45OTJIODcuOTE5OTk5OTk5OTk5OTlWMTYzLjk1Mkg5Ni43NTE5OTk5OTk5OTk5OFYxNjguMzA0SDg3LjkxOTk5OTk5OTk5OTk5VjE3My42NDhIOTcuNDg3OTk5OTk5OTk5OTlWMTc4LjBaTTEwMS44MDc5OTk5OTk5OTk5OCAxNzguMFYxNTQuNjRIMTEwLjQxNTk5OTk5OTk5OTk4TDExOS4yMTU5OTk5OTk5OTk5OCAxNzMuNzQ0SDExOS42NjM5OTk5OTk5OTk5OVYxNTQuNjRIMTI0LjU5MTk5OTk5OTk5OTk4VjE3OC4wSDExNS45MTk5OTk5OTk5OTk5OUwxMDcuMTE5OTk5OTk5OTk5OTggMTU4Ljg5NjAwMDAwMDAwMDAySDEwNi42NzE5OTk5OTk5OTk5OFYxNzguMFpNMTI4LjYyMzk5OTk5OTk5OTk3IDE3MS4yMTZWMTY2LjY3MkgxNDIuMDk1OTk5OTk5OTk5OThWMTcxLjIxNlpNMTQ0LjcyIDE3OC4wVjE3NC4wNjRMMTU2LjY4OCAxNTkuMzQ0TDE1Ni4zNjggMTU4LjkyOEgxNDUuMTM2VjE1NC42NEgxNjMuMDg4VjE1OC41NzZMMTUxLjEyIDE3My4yOTZMMTUxLjQwOCAxNzMuNjhIMTYzLjA4OFYxNzguMFpNMTczLjU1MiAxNzguMTI4VjE1NC40NDhIMTgyLjIyNFExODUuMzkyIDE1NC40NDggMTg3Ljc2IDE1NS4zNzZRMTkwLjEyOCAxNTYuMzA0IDE5MS43MjggMTU3LjkwNFExOTMuMzI4IDE1OS41MDQgMTk0LjExMiAxNjEuNTY3OTk5OTk5OTk5OThRMTk0Ljg5NiAxNjMuNjMyIDE5NC44OTYgMTY1LjkwNFYxNjYuNjA4UTE5NC44OTYgMTY4LjcyIDE5NC4xMTIgMTcwLjc4NFExOTMuMzI4IDE3Mi44NDggMTkxLjcyOCAxNzQuNDk2UTE5MC4xMjggMTc2LjE0NCAxODcuNzYgMTc3LjEzNlExODUuMzkyIDE3OC4xMjggMTgyLjIyNCAxNzguMTI4Wk0xNzguOCAxNTkuMzQ0VjE3My4yMzJIMTgyLjUxMlExODQuMTQ0IDE3My4yMzIgMTg1LjQ1NjAwMDAwMDAwMDAyIDE3Mi43MzZRMTg2Ljc2OCAxNzIuMjQgMTg3LjY5NiAxNzEuMzI4UTE4OC42MjQgMTcwLjQxNiAxODkuMTAzOTk5OTk5OTk5OTggMTY5LjEyUTE4OS41ODQgMTY3LjgyNCAxODkuNTg0IDE2Ni4yNTZRMTg5LjU4NCAxNjQuNjI0IDE4OS4xMDM5OTk5OTk5OTk5OCAxNjMuMzQ0UTE4OC42MjQgMTYyLjA2NCAxODcuNjk2IDE2MS4xNjhRMTg2Ljc2OCAxNjAuMjcyIDE4NS40NTYwMDAwMDAwMDAwMiAxNTkuODA4UTE4NC4xNDQgMTU5LjM0NCAxODIuNTEyIDE1OS4zNDRaTTE5OC42MDc5OTk5OTk5OTk5OCAxNzguMFYxNTQuNjRIMjAzLjg1NlYxNzguMFpNMjIwLjIzOTk5OTk5OTk5OTk4IDE3OC42MDhRMjE3LjEwMzk5OTk5OTk5OTk4IDE3OC42MDggMjE0Ljc2Nzk5OTk5OTk5OTk3IDE3Ny41Njc5OTk5OTk5OTk5OFEyMTIuNDMyIDE3Ni41MjggMjEwLjkxMTk5OTk5OTk5OTk4IDE3NC43NjhRMjA5LjM5MiAxNzMuMDA4IDIwOC42NTYgMTcwLjg2NFEyMDcuOTIgMTY4LjcyIDIwNy45MiAxNjYuNTc2VjE2NS44NzJRMjA3LjkyIDE2My42NjQgMjA4LjY1NiAxNjEuNTUyUTIwOS4zOTIgMTU5LjQ0IDIxMC44OCAxNTcuNzEyUTIxMi4zNjggMTU1Ljk4NCAyMTQuNTkxOTk5OTk5OTk5OTggMTU0Ljk2UTIxNi44MTU5OTk5OTk5OTk5NyAxNTMuOTM2IDIxOS43Mjc5OTk5OTk5OTk5OCAxNTMuOTM2UTIyMi44OTYgMTUzLjkzNiAyMjUuMzI3OTk5OTk5OTk5OTcgMTU1LjEwMzk5OTk5OTk5OTk4UTIyNy43NiAxNTYuMjcyIDIyOS4yMzE5OTk5OTk5OTk5NyAxNTguMzM2UTIzMC43MDM5OTk5OTk5OTk5OCAxNjAuNCAyMzAuOTI4IDE2My4xMkgyMjUuNjc5OTk5OTk5OTk5OThRMjI1LjQ4Nzk5OTk5OTk5OTk3IDE2MS44NCAyMjQuNjcxOTk5OTk5OTk5OTcgMTYwLjg4UTIyMy44NTYgMTU5LjkyIDIyMi41OTE5OTk5OTk5OTk5OCAxNTkuMzc1OTk5OTk5OTk5OThRMjIxLjMyNzk5OTk5OTk5OTk3IDE1OC44MzIgMjE5LjcyNzk5OTk5OTk5OTk4IDE1OC44MzJRMjE4LjE5MTk5OTk5OTk5OTk4IDE1OC44MzIgMjE2Ljk5MTk5OTk5OTk5OTk2IDE1OS4zNzU5OTk5OTk5OTk5OFEyMTUuNzkxOTk5OTk5OTk5OTcgMTU5LjkyIDIxNC45NDM5OTk5OTk5OTk5NiAxNjAuOTExOTk5OTk5OTk5OThRMjE0LjA5NTk5OTk5OTk5OTk4IDE2MS45MDQgMjEzLjY2NCAxNjMuMjY0UTIxMy4yMzE5OTk5OTk5OTk5NyAxNjQuNjI0IDIxMy4yMzE5OTk5OTk5OTk5NyAxNjYuMjU2UTIxMy4yMzE5OTk5OTk5OTk5NyAxNjcuOTUyIDIxMy42OTU5OTk5OTk5OTk5NyAxNjkuMzQ0UTIxNC4xNiAxNzAuNzM2IDIxNS4wNTU5OTk5OTk5OTk5OCAxNzEuNzQ0UTIxNS45NTE5OTk5OTk5OTk5NyAxNzIuNzUyIDIxNy4yNzk5OTk5OTk5OTk5NyAxNzMuMjk2UTIxOC42MDc5OTk5OTk5OTk5OCAxNzMuODQgMjIwLjIzOTk5OTk5OTk5OTk4IDE3My44NFEyMjIuNDE2IDE3My44NCAyMjQuMDE2IDE3Mi45NDRRMjI1LjA0IDE3Mi4zNjggMjI1LjY3OTk5OTk5OTk5OTk4IDE3MS41NjhWMTY5LjYxNTk5OTk5OTk5OTk5SDIxOS41Njc5OTk5OTk5OTk5OFYxNjUuODRIMjMyLjQzMlYxNjkuNjE1OTk5OTk5OTk5OTlIMjMwLjUxMTk5OTk5OTk5OTk3VjE3My41ODRRMjI5LjAwNzk5OTk5OTk5OTk4IDE3Ni4wMTYgMjI2LjM2OCAxNzcuMzEyUTIyMy43Mjc5OTk5OTk5OTk5OCAxNzguNjA4IDIyMC4yMzk5OTk5OTk5OTk5OCAxNzguNjA4Wk0yMzUuODg3OTk5OTk5OTk5OTggMTc4LjBWMTU0LjY0SDI0MS4xMzZWMTc4LjBaTTI1MS4wODggMTc4LjBWMTU5LjIxNkgyNDQuNTI4VjE1NC42NEgyNjIuOTI4VjE1OS4yMTZIMjU2LjMzNlYxNzguMFpNMjY0LjAxNTk5OTk5OTk5OTk2IDE3OC4wIDI3MS43Mjc5OTk5OTk5OTk5NSAxNTQuNjRIMjgwLjIwNzk5OTk5OTk5OTk3TDI4OC4yMDc5OTk5OTk5OTk5NyAxNzguMEgyODIuNzY4TDI4MC44OCAxNzIuMjA4SDI3MS4xMTk5OTk5OTk5OTk5NUwyNjkuMjYzOTk5OTk5OTk5OTUgMTc4LjBaTTI3OS40Mzk5OTk5OTk5OTk5NCAxNjcuODU2IDI3Ni41Mjc5OTk5OTk5OTk5NiAxNTguOTI4SDI3NS4zNDM5OTk5OTk5OTk5NEwyNzIuNDk2IDE2Ny44NTZaTTI5MS4yNDggMTc4LjBWMTU0LjY0SDI5Ni40OTZWMTczLjM5MkgzMDUuNjQ3OTk5OTk5OTk5OTdWMTc4LjBaIiBmaWxsPSIjRkZGRkZGIi8+PHBhdGggZD0iTTEwMS4wMSAyMTAuMFYyMDEuMTkySDEwMy42ODU5OTk5OTk5OTk5OVExMDQuNzY2IDIwMS4xOTIgMTA1LjQ5MiAyMDEuNTM0UTEwNi4yMTggMjAxLjg3NiAxMDYuNTkgMjAyLjVRMTA2Ljk2MiAyMDMuMTI0IDEwNi45NjIgMjAzLjk3NlYyMDQuMTY4UTEwNi45NjIgMjA1LjAwOCAxMDYuNTkgMjA1LjYzOFExMDYuMjE4IDIwNi4yNjggMTA1LjQ5MiAyMDYuNjFRMTA0Ljc2NiAyMDYuOTUyIDEwMy42ODU5OTk5OTk5OTk5OSAyMDYuOTUySDEwMi4xODU5OTk5OTk5OTk5OVYyMTAuMFpNMTAyLjE4NTk5OTk5OTk5OTk5IDIwMi4yMjRWMjA1LjkySDEwMy45MDJRMTA0LjUyNiAyMDUuOTIgMTA0LjkzNCAyMDUuNjczOTk5OTk5OTk5OThRMTA1LjM0MiAyMDUuNDI4IDEwNS41NTE5OTk5OTk5OTk5OSAyMDUuMDA3OTk5OTk5OTk5OThRMTA1Ljc2MiAyMDQuNTg4IDEwNS43NjIgMjA0LjA3MlExMDUuNzYyIDIwMy41NDQgMTA1LjU1MTk5OTk5OTk5OTk5IDIwMy4xMjQwMDAwMDAwMDAwMlExMDUuMzQyIDIwMi43MDQgMTA0LjkzNCAyMDIuNDY0UTEwNC41MjYgMjAyLjIyNCAxMDMuOTAyIDIwMi4yMjRaTTExMi43NzAwMDAwMDAwMDAwMSAyMTAuMFYyMDEuMTkySDExNS42MzhRMTE2LjU5OCAyMDEuMTkyIDExNy4zMTgwMDAwMDAwMDAwMSAyMDEuNDgwMDAwMDAwMDAwMDJRMTE4LjAzODAwMDAwMDAwMDAxIDIwMS43NjggMTE4LjQzNCAyMDIuMzY4UTExOC44MyAyMDIuOTY4IDExOC44MyAyMDMuOTE2VjIwNC4xMDhRMTE4LjgzIDIwNS4wNTYgMTE4LjQyOCAyMDUuNjU2UTExOC4wMjYwMDAwMDAwMDAwMSAyMDYuMjU2IDExNy4zMTgwMDAwMDAwMDAwMSAyMDYuNTQ0UTExNy4xODYgMjA2LjU5MiAxMTcuMDY2IDIwNi42MjhMMTE5LjYxIDIxMC4wSDExOC4xODJMMTE1LjgxODAwMDAwMDAwMDAxIDIwNi44MzJRMTE1LjczNDAwMDAwMDAwMDAxIDIwNi44MzIgMTE1LjYzOCAyMDYuODMySDExMy45NDZWMjEwLjBaTTExMy45NDYgMjAyLjIyNFYyMDUuNzg4SDExNS44NTRRMTE2LjQwNiAyMDUuNzg4IDExNi44MDIgMjA1LjU2UTExNy4xOTgwMDAwMDAwMDAwMSAyMDUuMzMyIDExNy40MTQwMDAwMDAwMDAwMiAyMDQuOTNRMTE3LjYzMDAwMDAwMDAwMDAxIDIwNC41MjggMTE3LjYzMDAwMDAwMDAwMDAxIDIwNC4wMTJRMTE3LjYzMDAwMDAwMDAwMDAxIDIwMy40OTYgMTE3LjQxNDAwMDAwMDAwMDAyIDIwMy4wOTRRMTE3LjE5ODAwMDAwMDAwMDAxIDIwMi42OTIgMTE2LjgwMiAyMDIuNDU4UTExNi40MDYgMjAyLjIyNCAxMTUuODU0IDIwMi4yMjRaTTEyNS4yNzQwMDAwMDAwMDAwMiAyMTAuMFYyMDEuMjRIMTI2LjQ1VjIxMC4wWk0xMzUuMTI2MDAwMDAwMDAwMDMgMjEwLjAgMTMyLjA5MDAwMDAwMDAwMDAzIDIwMS4yNEgxMzMuMzAyMDAwMDAwMDAwMDJMMTM1LjkzMDAwMDAwMDAwMDA0IDIwOC45NDRIMTM2LjM3NDAwMDAwMDAwMDAyTDEzOC43ODYwMDAwMDAwMDAwMyAyMDEuMjRIMTM5Ljk2MjAwMDAwMDAwMDAyTDEzNy4xNDIwMDAwMDAwMDAwMiAyMTAuMFpNMTQ0LjczODAwMDAwMDAwMDAzIDIxMC4wIDE0Ny44OTQgMjAxLjI0SDE0OS44ODYwMDAwMDAwMDAwMkwxNTMuMTM4IDIxMC4wSDE1MS45MjYwMDAwMDAwMDAwMkwxNTAuOTY2IDIwNy4zODRIMTQ2Ljg1MDAwMDAwMDAwMDAyTDE0NS45MTQwMDAwMDAwMDAwMiAyMTAuMFpNMTUwLjU3MDAwMDAwMDAwMDAyIDIwNi4zMjggMTQ5LjA5NDAwMDAwMDAwMDAyIDIwMi4yOTZIMTQ4LjY1TDE0Ny4yMjIgMjA2LjMyOFpNMTYwLjUzMDAwMDAwMDAwMDAzIDIxMC4wVjIwMi4yOTZIMTU3Ljg2NjAwMDAwMDAwMDA0VjIwMS4yNEgxNjQuMzcwMDAwMDAwMDAwMDNWMjAyLjI5NkgxNjEuNzA2MDAwMDAwMDAwMDJWMjEwLjBaTTE3MC4wMzQwMDAwMDAwMDAwMiAyMTAuMFYyMDEuMjRIMTc1LjA5ODAwMDAwMDAwMDA0VjIwMi4yOTZIMTcxLjIxMDAwMDAwMDAwMDA0VjIwNS4wMkgxNzQuODQ2MDAwMDAwMDAwMDNWMjA2LjA3NkgxNzEuMjEwMDAwMDAwMDAwMDRWMjA4Ljk0NEgxNzUuMjE4MDAwMDAwMDAwMDJWMjEwLjBaTTE4OC4xMzAwMDAwMDAwMDAwMiAyMTAuMFYyMDEuMjRIMTg5LjMwNjAwMDAwMDAwMDA0VjIwOC45NDRIMTkzLjA3NDAwMDAwMDAwMDA0VjIxMC4wWk0xOTguNzYyMDAwMDAwMDAwMDMgMjEwLjBWMjAxLjI0SDE5OS45MzgwMDAwMDAwMDAwNVYyMTAuMFpNMjA2LjU4NjAwMDAwMDAwMDA0IDIxMC4wVjIwMS4yNEgyMDguMTQ2MDAwMDAwMDAwMDRMMjEwLjczODAwMDAwMDAwMDA2IDIwNy4wODRIMjEwLjkzMDAwMDAwMDAwMDA2TDIxMy41MTAwMDAwMDAwMDAwNSAyMDEuMjRIMjE1LjA4MjAwMDAwMDAwMDA1VjIxMC4wSDIxMy45MDYwMDAwMDAwMDAwNlYyMDIuNzRMMjExLjUwNjAwMDAwMDAwMDA2IDIwOC4xODhIMjEwLjA2NjAwMDAwMDAwMDA2TDIwNy42NjYwMDAwMDAwMDAwNSAyMDIuNzY0VjIxMC4wWk0yMjEuNzMwMDAwMDAwMDAwMDUgMjEwLjBWMjAxLjI0SDIyMi45MDYwMDAwMDAwMDAwNlYyMTAuMFpNMjMxLjI1ODAwMDAwMDAwMDA3IDIxMC4wVjIwMi4yOTZIMjI4LjU5NDAwMDAwMDAwMDA4VjIwMS4yNEgyMzUuMDk4MDAwMDAwMDAwMDdWMjAyLjI5NkgyMzIuNDM0MDAwMDAwMDAwMDVWMjEwLjBaTTI0MC43NjIwMDAwMDAwMDAwNiAyMTAuMFYyMDEuMjRIMjQ1LjgyNjAwMDAwMDAwMDA4VjIwMi4yOTZIMjQxLjkzODAwMDAwMDAwMDA3VjIwNS4wMkgyNDUuNTc0MDAwMDAwMDAwMDdWMjA2LjA3NkgyNDEuOTM4MDAwMDAwMDAwMDdWMjA4Ljk0NEgyNDUuOTQ2MDAwMDAwMDAwMDVWMjEwLjBaTTI1Mi4wNDIwMDAwMDAwMDAwNiAyMTAuMDQ4VjIwMS4xOTJIMjU1LjA0MjAwMDAwMDAwMDA2UTI1Ni4yMzAwMDAwMDAwMDAxIDIwMS4xOTIgMjU3LjEwNjAwMDAwMDAwMDEgMjAxLjU1OFEyNTcuOTgyMDAwMDAwMDAwMSAyMDEuOTI0IDI1OC41NjQwMDAwMDAwMDAxIDIwMi41NDJRMjU5LjE0NjAwMDAwMDAwMDEgMjAzLjE2IDI1OS40MzQwMDAwMDAwMDAxIDIwMy45MjJRMjU5LjcyMjAwMDAwMDAwMDEgMjA0LjY4NCAyNTkuNzIyMDAwMDAwMDAwMSAyMDUuNDc2VjIwNS43NFEyNTkuNzIyMDAwMDAwMDAwMSAyMDYuNTA4IDI1OS40MzQwMDAwMDAwMDAxIDIwNy4yNzZRMjU5LjE0NjAwMDAwMDAwMDEgMjA4LjA0NCAyNTguNTY0MDAwMDAwMDAwMSAyMDguNjY4UTI1Ny45ODIwMDAwMDAwMDAxIDIwOS4yOTIgMjU3LjEwNjAwMDAwMDAwMDEgMjA5LjY3MDAwMDAwMDAwMDAyUTI1Ni4yMzAwMDAwMDAwMDAxIDIxMC4wNDggMjU1LjA0MjAwMDAwMDAwMDA2IDIxMC4wNDhaTTI1My4yMTgwMDAwMDAwMDAwNyAyMDIuMjcyVjIwOC45NjhIMjU1LjE2MjAwMDAwMDAwMDA2UTI1NS45NTQwMDAwMDAwMDAwNiAyMDguOTY4IDI1Ni41NzIwMDAwMDAwMDAwNiAyMDguNzA5OTk5OTk5OTk5OThRMjU3LjE5MDAwMDAwMDAwMDA1IDIwOC40NTIgMjU3LjYyODAwMDAwMDAwMDA0IDIwNy45OTU5OTk5OTk5OTk5OFEyNTguMDY2MDAwMDAwMDAwMSAyMDcuNTQgMjU4LjI5NDAwMDAwMDAwMDEgMjA2LjkyOFEyNTguNTIyMDAwMDAwMDAwMDUgMjA2LjMxNiAyNTguNTIyMDAwMDAwMDAwMDUgMjA1LjYwOFEyNTguNTIyMDAwMDAwMDAwMDUgMjA0Ljg2NCAyNTguMjk0MDAwMDAwMDAwMSAyMDQuMjU3OTk5OTk5OTk5OThRMjU4LjA2NjAwMDAwMDAwMDEgMjAzLjY1MiAyNTcuNjI4MDAwMDAwMDAwMDQgMjAzLjIwMlEyNTcuMTkwMDAwMDAwMDAwMDUgMjAyLjc1MiAyNTYuNTcyMDAwMDAwMDAwMDYgMjAyLjUxMlEyNTUuOTU0MDAwMDAwMDAwMDYgMjAyLjI3MiAyNTUuMTYyMDAwMDAwMDAwMDYgMjAyLjI3MloiIGZpbGw9IiNDQkQ1RTEiLz48L3N2Zz4=" alt="Gen-Z Digital"></div>
-  </div>
-</div></header>
+</header>
 
-<section id="about"><div class="wrap lede">
-  <h2>Who we are</h2>
-  <div class="body">
-    <p>We're Gen-Z Digital Private Limited, a small team based in Surat, India. We grew up with a phone in hand, not a desktop — so that's what we build for. No waiting rooms, no manuals, no learning curve: open the app and it should already make sense.</p>
-    <p>That's the whole premise of the company. We build apps for the problems we run into ourselves — not big platforms, just useful software, shipped by a small team that uses what it makes, for a generation that expects software to just work.</p>
-    <p>We're early. Focus Cam is live on the App Store, and another product is still being built. Both are listed below.</p>
-    <div class="facts">
-      <div><b>Founded</b><span>2026</span></div>
-      <div><b>Based in</b><span>Surat, Gujarat, India</span></div>
-      <div><b>Team</b><span>Small, founder-led</span></div>
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>Focus Cam &middot; Dashcam app</span>
+    <h1>Your phone is the <em>witness</em>.</h1>
+    <p class="lead">Focus Cam turns the phone you already carry into a dashcam. Every clip carries your speed, location and time, and when something goes wrong, the footage is locked before it can be lost.</p>
+    <div class="badges" id="download">
+      <a class="badge" href="https://apps.apple.com/in/app/focus-cam/id6826114033" aria-label="Download Focus Cam on the App Store"><img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store"></a>
+      <span class="soonwrap" title="Android version is being reviewed by Google Play"><span class="badge soon"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play (coming soon)" style="height:76px;margin:-12px -10px"></span><span class="tag">Coming soon</span></span>
+    </div>
+
+    <div class="ba" id="ba" aria-label="Before and after: an ordinary camera view compared with Focus Cam">
+      <div class="scene" aria-hidden="true">
+        <div class="stars"></div>
+        <div class="sky-glow"></div>
+        <svg class="skyline" viewBox="0 0 1000 120" preserveAspectRatio="none"><path fill="#0d1018" d="M0 120V70h40V40h30v30h20V55h35v65h15V30h40v90h20V60h25V20h30v100h25V75h40V45h20v75h30V35h45v85h20V65h30V50h25v70h35V25h40v95h25V60h30V80h40V40h25v80h30V55h35v65h20V70h30V30h35v90h40V65h30v55z"/><g fill="#ffcf7a" opacity=".55"><rect x="55" y="50" width="4" height="4"/><rect x="190" y="45" width="4" height="4"/><rect x="290" y="35" width="4" height="4"/><rect x="455" y="55" width="4" height="4"/><rect x="600" y="40" width="4" height="4"/><rect x="760" y="70" width="4" height="4"/><rect x="900" y="50" width="4" height="4"/></g></svg>
+        <div class="fog"></div>
+        <div class="ground"></div>
+        <div class="lanes"></div>
+        <svg class="car" viewBox="0 0 220 120"><defs><radialGradient id="tl"><stop offset="0" stop-color="#ff5a4e"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient></defs><ellipse cx="110" cy="112" rx="104" ry="8" fill="#000" opacity=".6"/><path d="M30 60 L52 22 Q56 14 66 14 H154 Q164 14 168 22 L190 60 Z" fill="#1b1e24"/><path d="M58 26 H162 L178 56 H42 Z" fill="#0d1220"/><rect x="14" y="56" width="192" height="46" rx="12" fill="#23262d"/><rect x="18" y="64" width="40" height="14" rx="4" fill="#ff3b30"/><rect x="162" y="64" width="40" height="14" rx="4" fill="#ff3b30"/><circle cx="38" cy="71" r="26" fill="url(#tl)" opacity=".6"/><circle cx="182" cy="71" r="26" fill="url(#tl)" opacity=".6"/><rect x="84" y="78" width="52" height="15" rx="2" fill="#f1f1ea"/><text x="110" y="89.5" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" text-anchor="middle" fill="#111">GJ05AB1234</text><rect x="20" y="100" width="28" height="10" rx="3" fill="#0b0c0f"/><rect x="172" y="100" width="28" height="10" rx="3" fill="#0b0c0f"/></svg>
+        <div class="headlights"></div>
+        <div class="vignette"></div>
+      </div>
+
+      <div class="before-fx" aria-hidden="true"></div>
+
+      <div class="hud" aria-hidden="true">
+        <div class="scan"></div>
+        <div class="tl"><span class="dot"></span><b>REC</b>&nbsp;<span id="clock">00:04:12</span></div>
+        <div class="tr">LOOP 8 GB &middot; 1080p</div>
+        <div class="platewrap"><div class="plate"><i></i><i></i><i></i><i></i><span>GJ 05 AB 1234 &middot; 94%</span></div></div>
+        <div class="crash">CRASH SAVED &middot; CLIP LOCKED</div>
+        <div class="bl">08 DEC 2026 21:47:03 &middot; 48 km/h &middot; 21.17024, 72.83106</div>
+        <div class="br"><span class="speed" id="spd">48</span><span class="unit">km/h &middot; GPS</span></div>
+      </div>
+
+      <span class="lbl l">Ordinary camera</span>
+      <span class="lbl r">Focus Cam</span>
+      <input type="range" min="0" max="100" value="38" step="0.1" id="baRange" aria-label="Drag to compare an ordinary camera with Focus Cam">
+      <div class="handle"></div>
+    </div>
+    <p class="hint">DRAG TO COMPARE</p>
+  </div>
+</section>
+
+<div class="dither" aria-hidden="true"></div>
+
+<!-- EXPLODED VIEW -->
+<section class="explode" id="how">
+  <div class="sticky">
+    <div class="wrap grid">
+      <div class="stage" aria-hidden="true">
+        <div class="stack" id="stack">
+          <div class="layer body" style="--i:0"><div class="grid9"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+          <div class="layer sensor" style="--i:1"><svg viewBox="0 0 200 60" fill="none" stroke="#ff3b30" stroke-width="2.5" stroke-linejoin="round"><path d="M0 30h40l8-6 8 10 8-8 8 4h20l6-28 8 54 6-40 6 22 6-8h70"/></svg></div>
+          <div class="layer cam" style="--i:2"></div>
+          <div class="layer plate2" style="--i:3"><div class="pbox"></div></div>
+          <div class="layer hud2" style="--i:4"><div class="r">REC</div><div class="g">21.17024, 72.83106<br>08 DEC 2026 21:47</div><div class="s">48</div></div>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">How it works</span>
+        <h2 style="margin-top:16px;font-size:clamp(28px,3.2vw,42px)">Five layers of evidence, in one app.</h2>
+        <ul class="feats" id="feats">
+          <li><span class="n">01</span><div><h3>Speed, location and time on every frame</h3><p>Date, GPS speed and coordinates are burned into the video itself, so they travel with the clip wherever you share it.</p></div></li>
+          <li><span class="n">02</span><div><h3>Number plates read on your phone</h3><p>Draw a box on any frame and Focus reads the plate on the device. Nothing is uploaded, and every reading shows how sure it is.</p></div></li>
+          <li><span class="n">03</span><div><h3>Loop recording that manages itself</h3><p>720p or 1080p in 5-minute segments. Pick a limit from 4 to 32 GB and the oldest footage makes room automatically.</p></div></li>
+          <li><span class="n">04</span><div><h3>A sensor that never blinks</h3><p>Motion is checked 50 times a second. A hard impact locks the current clip so the loop can never overwrite it.</p></div></li>
+          <li><span class="n">05</span><div><h3>Footage stays on your phone</h3><p>No cloud uploads and no audio recording, ever. Your drives are grouped, searchable and yours to keep or delete.</p></div></li>
+        </ul>
+      </div>
     </div>
   </div>
-</div></section>
+</section>
 
-<section id="directors"><div class="wrap">
-  <h2 style="margin-bottom:34px">Directors</h2>
-  <div class="plist">
-    <div class="prow"><div class="dot" style="background:var(--green)"></div><h3>Dr. Bharat Jivani</h3><div class="status">Director</div><div class="desc">Director at Gen-Z Digital Private Limited.</div></div>
-    <div class="prow"><div class="dot" style="background:var(--orange)"></div><h3>Mr. Vedant Prakash Jivani</h3><div class="status">Director</div><div class="desc">Director at Gen-Z Digital Private Limited.</div></div>
+<!-- CRASH TIMELINE -->
+<section class="sec" id="crash">
+  <div class="wrap reveal">
+    <span class="eyebrow"><span class="dot"></span>When it matters</span>
+    <h2 style="margin-top:18px;max-width:16ch">The first seconds after a crash are handled.</h2>
+    <div class="timeline">
+      <div class="step"><span class="t">T + 0.00 s</span><h3>Impact sensed</h3><p>A sudden hit above 5.5 g is picked up by the phone's motion sensors.</p><div class="bar"><i></i></div></div>
+      <div class="step"><span class="t">T + 0.02 s</span><h3>Clip locked</h3><p>The current recording moves to a protected folder the loop can't touch.</p><div class="bar"><i></i></div></div>
+      <div class="step"><span class="t">T + 1 s</span><h3>Message ready</h3><p>For serious impacts, a text to your emergency contact is prepared with a map link to where you are.</p><div class="bar"><i></i></div></div>
+      <div class="step"><span class="t">You decide</span><h3>You tap Send</h3><p>Focus never sends anything on its own. You check the message and send it yourself.</p><div class="bar"><i></i></div></div>
+    </div>
+    <p class="note">Focus Cam is not an emergency service. Crash detection can miss a crash or trigger by mistake. In an emergency, call 112 or your local emergency number.</p>
   </div>
-</div></section>
+</section>
 
-<section id="work"><div class="wrap">
-  <h2 style="margin-bottom:34px">What we're building</h2>
-  <div class="plist">
-    <div class="prow" id="focus-cam"><div class="dot" style="background:var(--pink)"></div><h3>Focus Cam</h3><div class="status">Live on the App Store · iPhone</div><div class="desc"><span class="motto">Your evidence and witness on the road.</span>A dashcam app that turns the iPhone you already have into one. It loops recording within your storage limit, with your speed and GPS location burned into every clip. The moment it senses a crash, that clip is locked so it can't be overwritten, and a message to your emergency contact is prepared with your location. You check it and tap Send yourself. Number plates are read on your phone, not in the cloud, there's no audio recording, and your footage stays on your phone. Free to download. Focus Premium is needed to use it, with 3 days free to start.<div class="store"><a class="badge" href="https://apps.apple.com/in/app/focus-cam/id6826114033" target="_blank" rel="noopener" aria-label="Download Focus Cam on the App Store"><img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store"></a><span class="soon">Android version coming soon</span></div><div class="links"><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div></div></div>
-    <div class="prow"><div class="dot" style="background:var(--blue)"></div><h3>Stock Compare</h3><div class="status">In development</div><div class="desc">A screener for Indian stocks that scores each one on five things that actually matter — quality, growth, valuation, trend, and volume — instead of burying you in raw numbers.</div></div>
+<section>
+  <div class="wrap reveal">
+    <div class="promises">
+      <div><b>0</b><span>seconds of audio recorded</span></div>
+      <div><b>100%</b><span>of plate reading done on your phone</span></div>
+      <div><b>50&times;</b><span>motion checks every second</span></div>
+      <div><b>4&ndash;32 GB</b><span>loop limit you choose</span></div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="do"><div class="wrap">
-  <h2 style="margin-bottom:34px">What we do</h2>
-  <div class="cgrid">
-    <div><h3>Mobile apps</h3><p>iOS and Android, built to be used daily, not just downloaded once.</p></div>
-    <div><h3>Product design</h3><p>We design and build in the same small team, so nothing gets lost in translation.</p></div>
-    <div><h3>Our own ideas</h3><p>We build what we need first. If it's useful to us, it's probably useful to someone else.</p></div>
+<!-- PRICING -->
+<section class="sec" id="pricing">
+  <div class="wrap price reveal">
+    <div>
+      <span class="eyebrow">Pricing</span>
+      <h2 style="margin-top:18px">Less than a cup of chai, every month.</h2>
+      <p class="lead" style="margin-top:18px">One plan with everything in it. Try it free for 3 days, then decide.</p>
+    </div>
+    <div class="pcard">
+      <div class="app"><img src="/assets/focus-icon.png" alt="Focus Cam app icon"><div><b>Focus Premium</b><br><span style="color:var(--mut);font-size:14px">iPhone and Android</span></div></div>
+      <div class="amt">&#8377;29<small> / month in India</small></div>
+      <ul>
+        <li>3 days free to start</li>
+        <li>Every feature: 1080p, crash lock, plate reader, all speedometer styles</li>
+        <li>Cancel any time in the App Store or Google Play</li>
+      </ul>
+      <p class="fine">iPhone: 3-day free trial through Apple, then billed monthly unless cancelled at least 24 hours before it ends. Android: 3 days free from first sign-in, no payment details needed. Prices outside India may differ and include applicable taxes.</p>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="contact"><div class="wrap contact">
-  <h2>Say hello.</h2>
-  <div>
+<div class="dither" aria-hidden="true"></div>
+
+<!-- COMPANY -->
+<section class="sec" id="company">
+  <div class="wrap">
+    <div class="company reveal">
+      <div>
+        <span class="eyebrow">Gen-Z Digital</span>
+        <h2 style="margin-top:18px">Software for people who grew up online.</h2>
+        <p style="margin-top:22px">We're Gen-Z Digital Private Limited, a small team in Surat, India. We grew up with a phone in hand, not a desktop, so that's what we build for. No waiting rooms, no manuals, no learning curve: open the app and it should already make sense.</p>
+        <p>We build apps for problems we run into ourselves. Not big platforms, just useful software, shipped by a small team that uses what it makes.</p>
+        <div class="facts"><div><small>Founded</small>2026</div><div><small>Based in</small>Surat, India</div><div><small>Team</small>Founder-led</div></div>
+      </div>
+      <div class="people">
+        <span class="eyebrow" style="margin-bottom:6px">Directors</span>
+        <div class="person"><div class="avatar">BJ</div><div><b>Dr. Bharat Jivani</b><span>Director</span></div></div>
+        <div class="person"><div class="avatar">VJ</div><div><b>Mr. Vedant Prakash Jivani</b><span>Director</span></div></div>
+      </div>
+    </div>
+
+    <div class="products reveal">
+      <div class="prod">
+        <span class="st live">Live on iPhone &middot; Android in review</span>
+        <h3>Focus Cam</h3>
+        <p>Your evidence and witness on the road. A dashcam app with loop recording, burned-in speed and GPS, crash lock and an on-device plate reader.</p>
+        <div class="links"><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+      </div>
+    </div>
+
+    <div class="what reveal">
+      <div><h3>Mobile apps</h3><p>iOS and Android, built to be used daily, not downloaded once.</p></div>
+      <div><h3>Product design</h3><p>We design and build in the same small team, so nothing gets lost in translation.</p></div>
+      <div><h3>Our own ideas</h3><p>We build what we need first. If it's useful to us, it's probably useful to someone else.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap reveal">
+    <span class="eyebrow">Get in touch</span>
+    <h2 style="margin-top:18px">Say hello.</h2>
     <a class="mail" href="mailto:genzdigitalprivatelimited@gmail.com">genzdigitalprivatelimited@gmail.com</a>
-    <div class="meta">Gen-Z Digital Private Limited · Surat, Gujarat, India</div>
+    <p style="color:var(--mut);margin-top:22px">Gen-Z Digital Private Limited &middot; Surat, Gujarat, India</p>
   </div>
-</div></section>
+</section>
 
-<footer class="wrap">
-  <a class="brand" href="#"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAuMCAxNjAuMCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiPjxkZWZzPjxjbGlwUGF0aCBpZD0ibSI+PHBhdGggZD0iTTczLjYyMjg1NzE0Mjg1NzEzIDEyNS4zODRWMTEwLjAwOEwxMTcuMTQ2ODU3MTQyODU3MTMgNTUuMkwxMTYuMDMwODU3MTQyODU3MTMgNTMuNzEySDc1LjM1ODg1NzE0Mjg1NzEzVjM0Ljg2NDAwMDAwMDAwMDAwNEgxNDYuNDEwODU3MTQyODU3MTRWNTAuMjM5OTk5OTk5OTk5OTk1TDEwMi43NjI4NTcxNDI4NTcxMyAxMDUuMDQ4TDEwMy44Nzg4NTcxNDI4NTcxMyAxMDYuNTM2SDE0NS45MTQ4NTcxNDI4NTcxM1YxMjUuMzg0WiIvPjwvY2xpcFBhdGg+PC9kZWZzPjxwYXRoIGQ9Ik02Mi40ODA1NzE0Mjg1NzE0MyAxMjcuODY0UTQ5LjcwODU3MTQyODU3MTQzIDEyNy44NjQgNDAuNTMyNTcxNDI4NTcxNDMgMTIzLjU4NjAwMDAwMDAwMDAxUTMxLjM1NjU3MTQyODU3MTQyOCAxMTkuMzA4IDI1LjUyODU3MTQyODU3MTQzIDExMi4zNjRRMTkuNzAwNTcxNDI4NTcxNDMgMTA1LjQyIDE2Ljk3MjU3MTQyODU3MTQyOCA5Ny4yMzU5OTk5OTk5OTk5OVExNC4yNDQ1NzE0Mjg1NzE0MyA4OS4wNTE5OTk5OTk5OTk5OSAxNC4yNDQ1NzE0Mjg1NzE0MyA4MS4yNDAwMDAwMDAwMDAwMVY3OC41MTJRMTQuMjQ0NTcxNDI4NTcxNDMgNzAuMDggMTcuMDk2NTcxNDI4NTcxNDMgNjEuODMzOTk5OTk5OTk5OTk2UTE5Ljk0ODU3MTQyODU3MTQzIDUzLjU4Nzk5OTk5OTk5OTk5NCAyNS43MTQ1NzE0Mjg1NzE0MzIgNDYuODkxOTk5OTk5OTk5OTk2UTMxLjQ4MDU3MTQyODU3MTQzIDQwLjE5NiA0MC4xNjA1NzE0Mjg1NzE0MyAzNi4xNjZRNDguODQwNTcxNDI4NTcxNDMgMzIuMTM1OTk5OTk5OTk5OTk2IDYwLjQ5NjU3MTQyODU3MTQzIDMyLjEzNTk5OTk5OTk5OTk5NlE3My4wMjA1NzE0Mjg1NzE0MyAzMi4xMzU5OTk5OTk5OTk5OTYgODIuNjMwNTcxNDI4NTcxNDMgMzYuNzI0UTkyLjI0MDU3MTQyODU3MTQzIDQxLjMxMiA5OC4wNjg1NzE0Mjg1NzE0MyA0OS40MzRRMTAzLjg5NjU3MTQyODU3MTQzIDU3LjU1NiAxMDQuODg4NTcxNDI4NTcxNDIgNjguMjJIODEuODI0NTcxNDI4NTcxNDNRODEuMDgwNTcxNDI4NTcxNDMgNjQuMTI4IDc4LjIyODU3MTQyODU3MTQzIDYwLjg0MlE3NS4zNzY1NzE0Mjg1NzE0MiA1Ny41NTYgNzAuODUwNTcxNDI4NTcxNDMgNTUuNjM0UTY2LjMyNDU3MTQyODU3MTQzIDUzLjcxMiA2MC40OTY1NzE0Mjg1NzE0MyA1My43MTJRNTQuOTE2NTcxNDI4NTcxNDMgNTMuNzEyIDUwLjYzODU3MTQyODU3MTQzIDU1LjYzNFE0Ni4zNjA1NzE0Mjg1NzE0MyA1Ny41NTYgNDMuNDQ2NTcxNDI4NTcxNDMgNjEuMDg5OTk5OTk5OTk5OTk2UTQwLjUzMjU3MTQyODU3MTQzIDY0LjYyNCAzOS4wNDQ1NzE0Mjg1NzE0MyA2OS40NlEzNy41NTY1NzE0Mjg1NzE0MyA3NC4yOTU5OTk5OTk5OTk5OSAzNy41NTY1NzE0Mjg1NzE0MyA4MC4wUTM3LjU1NjU3MTQyODU3MTQzIDg1LjcwNDAwMDAwMDAwMDAxIDM5LjE2ODU3MTQyODU3MTQzIDkwLjYwMlE0MC43ODA1NzE0Mjg1NzE0MzQgOTUuNSA0My44ODA1NzE0Mjg1NzE0MyA5OS4xNThRNDYuOTgwNTcxNDI4NTcxNDMgMTAyLjgxNiA1MS42OTI1NzE0Mjg1NzE0MjYgMTA0LjhRNTYuNDA0NTcxNDI4NTcxNDMgMTA2Ljc4Mzk5OTk5OTk5OTk5IDYyLjQ4MDU3MTQyODU3MTQzIDEwNi43ODM5OTk5OTk5OTk5OVE3MC4xNjg1NzE0Mjg1NzE0MyAxMDYuNzgzOTk5OTk5OTk5OTkgNzUuNzQ4NTcxNDI4NTcxNDIgMTAzLjU2UTc5LjU5MjU3MTQyODU3MTQzIDEwMS4zMjggODEuODI0NTcxNDI4NTcxNDMgOTguMTA0VjkzLjM5Mkg2MC4wMDA1NzE0Mjg1NzE0MjZWNzcuMjcxOTk5OTk5OTk5OTlIMTEwLjM0NDU3MTQyODU3MTQzVjkzLjM5MkgxMDIuOTA0NTcxNDI4NTcxNDNWMTA3LjUyNzk5OTk5OTk5OTk5UTk3LjIwMDU3MTQyODU3MTQ0IDExNy4zMjQgODYuNzIyNTcxNDI4NTcxNDMgMTIyLjU5NFE3Ni4yNDQ1NzE0Mjg1NzE0MyAxMjcuODY0IDYyLjQ4MDU3MTQyODU3MTQzIDEyNy44NjRaIiBmaWxsPSIjMEVBNUU5Ii8+PHBhdGggZD0iTTczLjYyMjg1NzE0Mjg1NzEzIDEyNS4zODRWMTEwLjAwOEwxMTcuMTQ2ODU3MTQyODU3MTMgNTUuMkwxMTYuMDMwODU3MTQyODU3MTMgNTMuNzEySDc1LjM1ODg1NzE0Mjg1NzEzVjM0Ljg2NDAwMDAwMDAwMDAwNEgxNDYuNDEwODU3MTQyODU3MTRWNTAuMjM5OTk5OTk5OTk5OTk1TDEwMi43NjI4NTcxNDI4NTcxMyAxMDUuMDQ4TDEwMy44Nzg4NTcxNDI4NTcxMyAxMDYuNTM2SDE0NS45MTQ4NTcxNDI4NTcxM1YxMjUuMzg0WiIgZmlsbD0iI0Y0M0Y1RSIvPjxwYXRoIGQ9Ik02Mi40ODA1NzE0Mjg1NzE0MyAxMjcuODY0UTQ5LjcwODU3MTQyODU3MTQzIDEyNy44NjQgNDAuNTMyNTcxNDI4NTcxNDMgMTIzLjU4NjAwMDAwMDAwMDAxUTMxLjM1NjU3MTQyODU3MTQyOCAxMTkuMzA4IDI1LjUyODU3MTQyODU3MTQzIDExMi4zNjRRMTkuNzAwNTcxNDI4NTcxNDMgMTA1LjQyIDE2Ljk3MjU3MTQyODU3MTQyOCA5Ny4yMzU5OTk5OTk5OTk5OVExNC4yNDQ1NzE0Mjg1NzE0MyA4OS4wNTE5OTk5OTk5OTk5OSAxNC4yNDQ1NzE0Mjg1NzE0MyA4MS4yNDAwMDAwMDAwMDAwMVY3OC41MTJRMTQuMjQ0NTcxNDI4NTcxNDMgNzAuMDggMTcuMDk2NTcxNDI4NTcxNDMgNjEuODMzOTk5OTk5OTk5OTk2UTE5Ljk0ODU3MTQyODU3MTQzIDUzLjU4Nzk5OTk5OTk5OTk5NCAyNS43MTQ1NzE0Mjg1NzE0MzIgNDYuODkxOTk5OTk5OTk5OTk2UTMxLjQ4MDU3MTQyODU3MTQzIDQwLjE5NiA0MC4xNjA1NzE0Mjg1NzE0MyAzNi4xNjZRNDguODQwNTcxNDI4NTcxNDMgMzIuMTM1OTk5OTk5OTk5OTk2IDYwLjQ5NjU3MTQyODU3MTQzIDMyLjEzNTk5OTk5OTk5OTk5NlE3My4wMjA1NzE0Mjg1NzE0MyAzMi4xMzU5OTk5OTk5OTk5OTYgODIuNjMwNTcxNDI4NTcxNDMgMzYuNzI0UTkyLjI0MDU3MTQyODU3MTQzIDQxLjMxMiA5OC4wNjg1NzE0Mjg1NzE0MyA0OS40MzRRMTAzLjg5NjU3MTQyODU3MTQzIDU3LjU1NiAxMDQuODg4NTcxNDI4NTcxNDIgNjguMjJIODEuODI0NTcxNDI4NTcxNDNRODEuMDgwNTcxNDI4NTcxNDMgNjQuMTI4IDc4LjIyODU3MTQyODU3MTQzIDYwLjg0MlE3NS4zNzY1NzE0Mjg1NzE0MiA1Ny41NTYgNzAuODUwNTcxNDI4NTcxNDMgNTUuNjM0UTY2LjMyNDU3MTQyODU3MTQzIDUzLjcxMiA2MC40OTY1NzE0Mjg1NzE0MyA1My43MTJRNTQuOTE2NTcxNDI4NTcxNDMgNTMuNzEyIDUwLjYzODU3MTQyODU3MTQzIDU1LjYzNFE0Ni4zNjA1NzE0Mjg1NzE0MyA1Ny41NTYgNDMuNDQ2NTcxNDI4NTcxNDMgNjEuMDg5OTk5OTk5OTk5OTk2UTQwLjUzMjU3MTQyODU3MTQzIDY0LjYyNCAzOS4wNDQ1NzE0Mjg1NzE0MyA2OS40NlEzNy41NTY1NzE0Mjg1NzE0MyA3NC4yOTU5OTk5OTk5OTk5OSAzNy41NTY1NzE0Mjg1NzE0MyA4MC4wUTM3LjU1NjU3MTQyODU3MTQzIDg1LjcwNDAwMDAwMDAwMDAxIDM5LjE2ODU3MTQyODU3MTQzIDkwLjYwMlE0MC43ODA1NzE0Mjg1NzE0MzQgOTUuNSA0My44ODA1NzE0Mjg1NzE0MyA5OS4xNThRNDYuOTgwNTcxNDI4NTcxNDMgMTAyLjgxNiA1MS42OTI1NzE0Mjg1NzE0MjYgMTA0LjhRNTYuNDA0NTcxNDI4NTcxNDMgMTA2Ljc4Mzk5OTk5OTk5OTk5IDYyLjQ4MDU3MTQyODU3MTQzIDEwNi43ODM5OTk5OTk5OTk5OVE3MC4xNjg1NzE0Mjg1NzE0MyAxMDYuNzgzOTk5OTk5OTk5OTkgNzUuNzQ4NTcxNDI4NTcxNDIgMTAzLjU2UTc5LjU5MjU3MTQyODU3MTQzIDEwMS4zMjggODEuODI0NTcxNDI4NTcxNDMgOTguMTA0VjkzLjM5Mkg2MC4wMDA1NzE0Mjg1NzE0MjZWNzcuMjcxOTk5OTk5OTk5OTlIMTEwLjM0NDU3MTQyODU3MTQzVjkzLjM5MkgxMDIuOTA0NTcxNDI4NTcxNDNWMTA3LjUyNzk5OTk5OTk5OTk5UTk3LjIwMDU3MTQyODU3MTQ0IDExNy4zMjQgODYuNzIyNTcxNDI4NTcxNDMgMTIyLjU5NFE3Ni4yNDQ1NzE0Mjg1NzE0MyAxMjcuODY0IDYyLjQ4MDU3MTQyODU3MTQzIDEyNy44NjRaIiBmaWxsPSIjRDI0RTczIiBjbGlwLXBhdGg9InVybCgjbSkiLz48L3N2Zz4=" alt="" style="width:22px;height:22px;object-fit:contain"><b>Gen-Z Digital</b></a>
-  <div>© 2026 Gen-Z Digital Private Limited</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Gen-Z Digital Private Limited</span>
+    <nav><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
+  </div>
 </footer>
 
 <script>
-requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById('fac').classList.add('go')));
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // nav background on scroll
+  var nav = document.getElementById('nav');
+  function onScrollNav(){ nav.classList.toggle('solid', scrollY > 20); }
+  addEventListener('scroll', onScrollNav, {passive:true}); onScrollNav();
+
+  // before / after slider
+  var ba = document.getElementById('ba'), range = document.getElementById('baRange'), touched = false;
+  function setPos(v){ ba.style.setProperty('--pos', v + '%'); range.value = v; }
+  range.addEventListener('input', function(){ touched = true; setPos(+range.value); });
+  ba.addEventListener('pointermove', function(e){
+    if (e.pointerType === 'mouse' && e.buttons === 0) {
+      var r = ba.getBoundingClientRect(); touched = true;
+      setPos(Math.max(0, Math.min(100, (e.clientX - r.left) / r.width * 100)));
+    }
+  });
+  // one gentle sweep so people notice it's interactive
+  if (!reduce) {
+    var t0 = null, keys = [38, 70, 24, 38];
+    function sweep(ts){
+      if (touched) return;
+      if (!t0) t0 = ts;
+      var k = (ts - t0) / 1100, i = Math.floor(k);
+      if (i >= keys.length - 1) { setPos(38); return; }
+      var f = k - i, e = f < .5 ? 2*f*f : 1 - Math.pow(-2*f + 2, 2) / 2;
+      setPos(keys[i] + (keys[i+1] - keys[i]) * e);
+      requestAnimationFrame(sweep);
+    }
+    var io0 = new IntersectionObserver(function(en){ if (en[0].isIntersecting) { setTimeout(function(){ requestAnimationFrame(sweep); }, 900); io0.disconnect(); } });
+    io0.observe(ba);
+  }
+
+  // live HUD: clock + speed
+  var clock = document.getElementById('clock'), spd = document.getElementById('spd'), sec = 252, s = 48;
+  if (!reduce) setInterval(function(){
+    sec++; var h = Math.floor(sec/3600), m = Math.floor(sec/60)%60, x = sec%60;
+    clock.textContent = [h,m,x].map(function(n){ return String(n).padStart(2,'0'); }).join(':');
+    s = Math.max(38, Math.min(62, s + Math.round(Math.random()*4 - 2))); spd.textContent = s;
+  }, 1000);
+
+  // exploded view driven by scroll
+  var sec2 = document.getElementById('how'), stack = document.getElementById('stack');
+  var feats = [].slice.call(document.querySelectorAll('#feats li'));
+  var wide = matchMedia('(min-width: 901px)');
+  function onScrollExplode(){
+    if (!wide.matches || reduce) { feats.forEach(function(li){ li.classList.add('on'); }); return; }
+    var r = sec2.getBoundingClientRect(), total = r.height - innerHeight;
+    var p = Math.max(0, Math.min(1, -r.top / total));
+    stack.style.setProperty('--p', Math.min(1, p * 1.35).toFixed(3));
+    var active = Math.floor(p * 5.2);
+    feats.forEach(function(li, i){ li.classList.toggle('on', i <= active); });
+  }
+  addEventListener('scroll', onScrollExplode, {passive:true}); addEventListener('resize', onScrollExplode); onScrollExplode();
+
+  // reveal on scroll
+  var io = new IntersectionObserver(function(en){ en.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
 </script>
 </body>
 </html>
