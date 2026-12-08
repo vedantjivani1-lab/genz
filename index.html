@@ -10,13 +10,11 @@
 <meta property="og:description" content="Loop recording, speed and GPS on every clip, crash detection and an on-device plate reader. By Gen-Z Digital.">
 <meta property="og:image" content="https://genzdigitalpl.site/assets/focus-icon.png">
 <link rel="icon" type="image/svg+xml" href="/assets/gz-mark.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="/assets/fonts.css">
 <style>
 :root{
   --bg:#07080a; --bg2:#0d0f13; --card:#111419; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
-  --fg:#eef0f3; --mut:#8b93a1; --dim:#5d6470;
+  --fg:#eef0f3; --mut:#8b93a1; --dim:#828a97;
   --rec:#ff3b30; --amber:#ffb224; --ok:#3ddc84;
   --display:"Sora",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
   --wrap:1180px;
@@ -59,10 +57,8 @@ section{position:relative}
 .badges{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap}
 .badge{position:relative;display:block;height:52px}
 .badge img{height:52px;width:auto}
-.badge.soon{opacity:.55;filter:grayscale(1)}
-.badge .tag{position:absolute;top:-10px;right:-8px;background:var(--amber);color:#111;font:700 10px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:6px;text-transform:uppercase;filter:none}
-.soonwrap{position:relative}
-.soonwrap .tag{position:absolute;top:-10px;right:-8px;background:var(--amber);color:#111;font:700 10px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:6px;text-transform:uppercase}
+.soonpill{display:inline-flex;flex-direction:column;justify-content:center;height:52px;padding:0 18px;border:1px solid var(--line2);border-radius:10px;color:var(--fg);font:600 15px/1.15 var(--sans,Inter),sans-serif}
+.soonpill small{font:600 10px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
 
 /* PARALLAX HERO */
 .phero{position:relative;height:100vh;min-height:660px;overflow:hidden;background:#04050a}
@@ -191,7 +187,7 @@ section{position:relative}
 .layer.cam::after{content:"";position:absolute;left:0;right:0;top:44%;height:10%;background:radial-gradient(50% 100% at 50% 100%,rgba(255,140,60,.35),transparent)}
 .layer.plate2{border:1px dashed rgba(255,178,36,.55);background:rgba(255,178,36,.04)}
 .layer.plate2 .pbox{position:absolute;left:34%;right:34%;top:56%;height:6%;border:2px solid var(--amber);border-radius:3px}
-.layer.plate2 .pbox::after{content:"GJ 05 AB 1234";position:absolute;left:50%;bottom:140%;transform:translateX(-50%);background:var(--amber);color:#111;font:700 9px/1 var(--mono);padding:4px 5px;border-radius:3px;white-space:nowrap}
+.layer.plate2 .pbox::after{content:"GJ 00 ZZ 1234";position:absolute;left:50%;bottom:140%;transform:translateX(-50%);background:var(--amber);color:#111;font:700 9px/1 var(--mono);padding:4px 5px;border-radius:3px;white-space:nowrap}
 .layer.hud2{border:1px solid rgba(255,255,255,.35);background:linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,.02))}
 .layer.hud2 .r{position:absolute;top:18px;left:16px;font:700 10px var(--mono);color:#fff;display:flex;gap:6px;align-items:center}
 .layer.hud2 .r::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rec)}
@@ -286,6 +282,8 @@ footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--mut);fon
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer nav a{margin-left:20px;text-decoration:none}
 footer nav a:hover{color:var(--fg)}
+footer .legal{flex-basis:100%;margin:6px 0 0;font-size:12.5px;color:var(--dim)}
+footer .legal a{text-decoration:none}
 @media (max-width:600px){footer nav a{margin:0 16px 0 0}}
 
 /* phone tuning */
@@ -347,10 +345,10 @@ footer nav a:hover{color:var(--fg)}
   <div class="wrap p-copy">
     <span class="eyebrow"><span class="dot"></span>Focus Cam &middot; Dashcam app</span>
     <h1>Your phone is the <em>witness</em>.</h1>
-    <p class="lead">Focus Cam turns the phone you already carry into a dashcam. Every clip carries your speed, location and time, and when something goes wrong, the footage is locked before it can be lost.</p>
+    <p class="lead">Focus Cam turns the phone you already carry into a dashcam. With GPS on, every clip carries your speed, location and time, and when a hard impact is sensed, that clip is locked away from the loop.</p>
     <div class="badges" id="download">
-      <a class="badge" href="https://apps.apple.com/in/app/focus-cam/id6826114033" aria-label="Download Focus Cam on the App Store"><img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store"></a>
-      <span class="soonwrap" title="Android version is being reviewed by Google Play"><span class="badge soon"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play (coming soon)" style="height:76px;margin:-12px -10px"></span><span class="tag">Coming soon</span></span>
+      <a class="badge" href="https://apps.apple.com/in/app/focus-cam/id6826114033" aria-label="Download Focus Cam on the App Store"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+      <span class="soonpill" title="The Android version is being reviewed"><small>Android</small>Coming soon</span>
     </div>
   </div>
   <div class="p-phone" data-d="-10" aria-hidden="true">
@@ -359,7 +357,7 @@ footer nav a:hover{color:var(--fg)}
     <div class="p-gps">21.17024, 72.83106<br>08 DEC 2026 21:47</div>
     <div class="p-spd">48<small>KM/H</small></div>
   </div>
-  <div class="p-tag t1" data-d="-18" aria-hidden="true">PLATE <b>GJ 05 AB 1234</b> &middot; 94%</div>
+  <div class="p-tag t1" data-d="-18" aria-hidden="true">PLATE <b>GJ 00 ZZ 1234</b> &middot; 94%</div>
   <div class="p-tag t2" data-d="-26" aria-hidden="true"><i></i>CLIP LOCKED AT 5.8 g</div>
   <a class="p-scroll" href="#compare" aria-label="Scroll to the comparison">SCROLL</a>
 </section>
@@ -377,7 +375,7 @@ footer nav a:hover{color:var(--fg)}
         <div class="fog"></div>
         <div class="ground"></div>
         <div class="lanes"></div>
-        <svg class="car" viewBox="0 0 220 120"><defs><radialGradient id="tl"><stop offset="0" stop-color="#ff5a4e"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient></defs><ellipse cx="110" cy="112" rx="104" ry="8" fill="#000" opacity=".6"/><path d="M30 60 L52 22 Q56 14 66 14 H154 Q164 14 168 22 L190 60 Z" fill="#1b1e24"/><path d="M58 26 H162 L178 56 H42 Z" fill="#0d1220"/><rect x="14" y="56" width="192" height="46" rx="12" fill="#23262d"/><rect x="18" y="64" width="40" height="14" rx="4" fill="#ff3b30"/><rect x="162" y="64" width="40" height="14" rx="4" fill="#ff3b30"/><circle cx="38" cy="71" r="26" fill="url(#tl)" opacity=".6"/><circle cx="182" cy="71" r="26" fill="url(#tl)" opacity=".6"/><rect x="84" y="78" width="52" height="15" rx="2" fill="#f1f1ea"/><text x="110" y="89.5" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" text-anchor="middle" fill="#111">GJ05AB1234</text><rect x="20" y="100" width="28" height="10" rx="3" fill="#0b0c0f"/><rect x="172" y="100" width="28" height="10" rx="3" fill="#0b0c0f"/></svg>
+        <svg class="car" viewBox="0 0 220 120"><defs><radialGradient id="tl"><stop offset="0" stop-color="#ff5a4e"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient></defs><ellipse cx="110" cy="112" rx="104" ry="8" fill="#000" opacity=".6"/><path d="M30 60 L52 22 Q56 14 66 14 H154 Q164 14 168 22 L190 60 Z" fill="#1b1e24"/><path d="M58 26 H162 L178 56 H42 Z" fill="#0d1220"/><rect x="14" y="56" width="192" height="46" rx="12" fill="#23262d"/><rect x="18" y="64" width="40" height="14" rx="4" fill="#ff3b30"/><rect x="162" y="64" width="40" height="14" rx="4" fill="#ff3b30"/><circle cx="38" cy="71" r="26" fill="url(#tl)" opacity=".6"/><circle cx="182" cy="71" r="26" fill="url(#tl)" opacity=".6"/><rect x="84" y="78" width="52" height="15" rx="2" fill="#f1f1ea"/><text x="110" y="89.5" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" text-anchor="middle" fill="#111">GJ00ZZ1234</text><rect x="20" y="100" width="28" height="10" rx="3" fill="#0b0c0f"/><rect x="172" y="100" width="28" height="10" rx="3" fill="#0b0c0f"/></svg>
         <div class="headlights"></div>
         <div class="vignette"></div>
       </div>
@@ -388,7 +386,7 @@ footer nav a:hover{color:var(--fg)}
         <div class="scan"></div>
         <div class="tl"><span class="dot"></span><b>REC</b>&nbsp;<span id="clock">00:04:12</span></div>
         <div class="tr">LOOP 8 GB &middot; 1080p</div>
-        <div class="platewrap"><div class="plate"><i></i><i></i><i></i><i></i><span>GJ 05 AB 1234 &middot; 94%</span></div></div>
+        <div class="platewrap"><div class="plate"><i></i><i></i><i></i><i></i><span>GJ 00 ZZ 1234 &middot; 94%</span></div></div>
         <div class="crash">CRASH SAVED &middot; CLIP LOCKED</div>
         <div class="bl">08 DEC 2026 21:47:03 &middot; 48 km/h &middot; 21.17024, 72.83106</div>
         <div class="br"><span class="speed" id="spd">48</span><span class="unit">km/h &middot; GPS</span></div>
@@ -425,7 +423,7 @@ footer nav a:hover{color:var(--fg)}
           <li><span class="n">01</span><div><h3>Speed, location and time on every frame</h3><p>Date, GPS speed and coordinates are burned into the video itself, so they travel with the clip wherever you share it.</p></div></li>
           <li><span class="n">02</span><div><h3>Number plates read on your phone</h3><p>Draw a box on any frame and Focus reads the plate on the device. Nothing is uploaded, and every reading shows how sure it is.</p></div></li>
           <li><span class="n">03</span><div><h3>Loop recording that manages itself</h3><p>720p or 1080p in 5-minute segments. Pick a limit from 4 to 32 GB and the oldest footage makes room automatically.</p></div></li>
-          <li><span class="n">04</span><div><h3>A sensor that never blinks</h3><p>Motion is checked 50 times a second. A hard impact locks the current clip so the loop can never overwrite it.</p></div></li>
+          <li><span class="n">04</span><div><h3>A sensor that keeps watch</h3><p>Motion is checked 50 times a second. A hard impact locks the current clip so the loop doesn't overwrite it.</p></div></li>
           <li><span class="n">05</span><div><h3>Footage stays on your phone</h3><p>No cloud uploads and no audio recording, ever. Your drives are grouped, searchable and yours to keep or delete.</p></div></li>
         </ul>
       </div>
@@ -532,6 +530,7 @@ footer nav a:hover{color:var(--fg)}
   <div class="wrap">
     <span>&copy; 2026 Gen-Z Digital Private Limited</span>
     <nav><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
+    <p class="legal">Gen-Z Digital Private Limited &middot; CIN U62099GJ2026PTC183858 &middot; Registered office: 404, 4th Floor, Ayush ICU Hospital, Lal Darwaja, Surat 395003, Gujarat, India &middot; <a href="tel:+918401450274">+91 84014 50274</a></p>
   </div>
 </footer>
 
